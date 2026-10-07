@@ -1,8 +1,11 @@
+import Hero from '../components/Hero'
+import AboutSection from '../components/AboutSection'
+
 export default function Home() {
   return (
-    <div style={{ padding: '2rem', textAlign: 'center' }}>
-      <h1>Özg Çelik Yapı</h1>
-      <p>React + Vite projesi başarıyla kuruldu ve geliştirmeye hazır.</p>
-    </div>
-  );
+    <main className="home-page">
+      <Hero />
+      <AboutSection />
+    </main>
+  )
 }

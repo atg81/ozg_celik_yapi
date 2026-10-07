@@ -19,6 +19,10 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -27,7 +31,7 @@
 
 body {
   min-height: 100vh;
-  background-color: var(--color-neutral);
+  background-color: var(--color-white);
   color: var(--color-primary);
 }
 
