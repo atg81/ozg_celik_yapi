@@ -1,0 +1,38 @@
+:root {
+  --color-primary: #12212F;
+  --color-secondary: #315A73;
+  --color-accent: #8BAE32;
+  --color-neutral: #EEF1F2;
+  --color-white: #FFFFFF;
+
+  --font-inter: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sora: 'Sora', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--font-inter);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-primary);
+  background-color: var(--color-neutral);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-neutral);
+  color: var(--color-primary);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
