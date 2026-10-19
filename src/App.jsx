@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import Principles from './pages/Principles'
 import Projects from './pages/Projects'
+import Activities from './pages/Activities'
 
 function App() {
   const [activePage, setActivePage] = useState('values')
@@ -13,6 +14,8 @@ function App() {
         return <Principles />
       case 'projects':
         return <Projects />
+      case 'services':
+        return <Activities />
       default:
         return <Home />
     }
