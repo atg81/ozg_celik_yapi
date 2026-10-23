@@ -1,0 +1,685 @@
+/* =============================================
+   CONTACT PAGE — Contact.css
+   ÖZG ÇELİK YAPI — İletişim & Teklif sayfası
+   Tüm seçiciler contact-* önekiyle başlar.
+   ============================================= */
+
+/* ─── 1. SAYFA KAPSAYICISI ─── */
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-neutral);
+  min-height: calc(100vh - 84px);
+}
+
+/* ─── 2. ÜST BAŞLIK ALANI ─── */
+.contact-hero {
+  background-color: var(--color-primary);
+  padding: 72px 0 64px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* İnce dekoratif çizgi — sol kenar */
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: var(--color-accent);
+}
+
+.contact-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.contact-hero-left {
+  flex: 1;
+  max-width: 680px;
+}
+
+.contact-hero-eyebrow {
+  font-family: var(--font-sora);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-hero-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-hero-title {
+  font-family: var(--font-sora);
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 800;
+  color: var(--color-white);
+  letter-spacing: 0.03em;
+  line-height: 1.12;
+  margin-bottom: 22px;
+}
+
+.contact-hero-desc {
+  font-family: var(--font-inter);
+  font-size: 0.975rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.68);
+  max-width: 560px;
+}
+
+/* Dekoratif bilgi etiketleri */
+.contact-hero-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.contact-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-inter);
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 7px 14px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.contact-hero-badge-icon {
+  font-size: 0.5rem;
+  color: var(--color-accent);
+  opacity: 0.8;
+}
+
+/* ─── 3. ANA İÇERİK BÖLÜMÜ ─── */
+.contact-content-section {
+  padding: 56px 0 80px;
+}
+
+.contact-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ─── 4. SOL SÜTUN ─── */
+.contact-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.contact-section-eyebrow {
+  font-family: var(--font-inter);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-section-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 2px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-section-title {
+  font-family: var(--font-sora);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+
+/* Lokasyon Kartı */
+.contact-location-card {
+  background-color: var(--color-white);
+  border: 1px solid rgba(18, 33, 47, 0.09);
+  border-radius: 3px;
+  padding: 28px 28px 24px;
+  margin-bottom: 16px;
+}
+
+.contact-location-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.contact-location-icon {
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.contact-location-title {
+  font-family: var(--font-sora);
+  font-size: 0.975rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.01em;
+}
+
+.contact-location-address {
+  font-family: var(--font-inter);
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--color-secondary);
+  letter-spacing: 0.01em;
+  margin-bottom: 14px;
+  padding-left: 28px;
+}
+
+.contact-location-desc {
+  font-family: var(--font-inter);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: rgba(18, 33, 47, 0.65);
+  margin-bottom: 24px;
+  padding-left: 28px;
+}
+
+/* İletişim Satırları */
+.contact-info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(18, 33, 47, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.contact-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(18, 33, 47, 0.06);
+}
+
+.contact-info-item:last-child {
+  border-bottom: none;
+}
+
+.contact-info-label {
+  font-family: var(--font-inter);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(18, 33, 47, 0.42);
+}
+
+.contact-info-value {
+  font-family: var(--font-inter);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  line-height: 1.55;
+}
+
+.contact-info-link {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: color 0.2s ease;
+}
+
+.contact-info-link:hover {
+  color: var(--color-accent);
+}
+
+/* Fabrika Konumu Paneli */
+.contact-map-panel {
+  background-color: var(--color-primary);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.contact-map-panel-header {
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+}
+
+.contact-map-label {
+  font-family: var(--font-inter);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.contact-map-body {
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-map-pin-icon {
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.contact-map-location-text {
+  font-family: var(--font-sora);
+  font-size: 0.975rem;
+  font-weight: 600;
+  color: var(--color-white);
+  letter-spacing: 0.02em;
+}
+
+/* ─── 5. SAĞ SÜTUN — FORM PANELİ ─── */
+.contact-right-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form-panel {
+  background-color: var(--color-white);
+  border: 1px solid rgba(18, 33, 47, 0.09);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+/* Form içerik sarmalayıcısı — QuoteRequestForm bileşenine padding verir */
+.contact-form-body {
+  padding: 32px 36px 36px;
+}
+
+.contact-form-panel-header {
+  background-color: var(--color-primary);
+  padding: 32px 36px 28px;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.contact-form-eyebrow {
+  font-family: var(--font-inter);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 10px;
+}
+
+.contact-form-title {
+  font-family: var(--font-sora);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.contact-form-desc {
+  font-family: var(--font-inter);
+  font-size: 0.855rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ─── 6. FORM ─── */
+.contact-form {
+  padding: 32px 36px 36px;
+}
+
+.contact-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field--full {
+  grid-column: 1 / -1;
+}
+
+.contact-field--half {
+  grid-column: span 1;
+}
+
+.contact-field-label {
+  font-family: var(--font-inter);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(18, 33, 47, 0.6);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.contact-required {
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  line-height: 1;
+}
+
+.contact-input,
+.contact-select,
+.contact-textarea {
+  font-family: var(--font-inter);
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  background-color: var(--color-white);
+  border: 1px solid rgba(18, 33, 47, 0.18);
+  border-radius: 3px;
+  padding: 11px 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: rgba(18, 33, 47, 0.35);
+}
+
+.contact-input:focus,
+.contact-select:focus,
+.contact-textarea:focus {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 3px rgba(49, 90, 115, 0.12);
+}
+
+.contact-input--error,
+.contact-input--error:focus {
+  border-color: #c0392b;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.1);
+}
+
+.contact-field-error {
+  font-family: var(--font-inter);
+  font-size: 0.76rem;
+  color: #c0392b;
+  letter-spacing: 0.01em;
+}
+
+.contact-field-error--kvkk {
+  margin-top: 4px;
+  display: block;
+}
+
+/* Select özel ok işareti */
+.contact-select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.contact-select-wrapper .contact-select {
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.contact-select-arrow {
+  position: absolute;
+  right: 12px;
+  color: rgba(18, 33, 47, 0.45);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+/* Textarea */
+.contact-textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+
+/* KVKK Onay Satırı */
+.contact-kvkk-row {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.contact-kvkk-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.contact-kvkk-label--error .contact-kvkk-text {
+  color: #c0392b;
+}
+
+.contact-checkbox {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin-top: 1px;
+  cursor: pointer;
+  accent-color: var(--color-secondary);
+  border-radius: 2px;
+}
+
+.contact-kvkk-text {
+  font-family: var(--font-inter);
+  font-size: 0.83rem;
+  line-height: 1.6;
+  color: rgba(18, 33, 47, 0.65);
+  transition: color 0.15s ease;
+}
+
+/* Gönderim Butonu */
+.contact-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  font-family: var(--font-inter);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  border: none;
+  border-radius: 3px;
+  padding: 15px 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.contact-submit-btn:hover {
+  background-color: #99be38;
+}
+
+.contact-submit-btn:active {
+  transform: translateY(1px);
+}
+
+.contact-submit-icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* ─── 7. BAŞARI MESAJI ─── */
+.contact-success-box {
+  padding: 48px 36px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.contact-success-icon {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(139, 174, 50, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-success-title {
+  font-family: var(--font-sora);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+}
+
+.contact-success-desc {
+  font-family: var(--font-inter);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: rgba(18, 33, 47, 0.6);
+  max-width: 400px;
+}
+
+.contact-success-btn {
+  font-family: var(--font-inter);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  background: none;
+  border: 1px solid rgba(49, 90, 115, 0.35);
+  border-radius: 3px;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  margin-top: 8px;
+}
+
+.contact-success-btn:hover {
+  border-color: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+/* ─── 8. RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .contact-content-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 0 28px;
+  }
+
+  .contact-hero-container {
+    padding: 0 28px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .contact-hero-badges {
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 56px 0 48px;
+  }
+
+  .contact-hero-container {
+    padding: 0 20px;
+  }
+
+  .contact-content-section {
+    padding: 40px 0 60px;
+  }
+
+  .contact-content-container {
+    padding: 0 20px;
+  }
+
+  .contact-form-body {
+    padding: 24px 20px 28px;
+  }
+
+  .contact-form-panel-header {
+    padding: 24px 20px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-field--half {
+    grid-column: 1 / -1;
+  }
+
+  .contact-hero-title {
+    font-size: 1.55rem;
+  }
+
+  .contact-hero-badges {
+    display: none;
+  }
+}

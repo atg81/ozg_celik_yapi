@@ -11,7 +11,7 @@ const NAV_ITEMS = [
   { id: 'contact', label: 'İLETİŞİM' }
 ]
 
-export default function Navbar({ activeItem, onNavigate }) {
+export default function Navbar({ activeItem, onNavigate, onTeklifClick, teklifBtnRef }) {
   const [internalActive, setInternalActive] = useState('home')
   const currentActive = activeItem !== undefined ? activeItem : internalActive
 
@@ -65,7 +65,13 @@ export default function Navbar({ activeItem, onNavigate }) {
 
         {/* Sağ Bölüm: Teklif Al Butonu */}
         <div className="navbar-cta">
-          <button type="button" className="btn-teklif">
+          <button
+            type="button"
+            className="btn-teklif"
+            ref={teklifBtnRef}
+            onClick={onTeklifClick}
+            aria-haspopup="dialog"
+          >
             TEKLİF AL
           </button>
         </div>
