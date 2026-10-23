@@ -4,6 +4,7 @@ import Home from './pages/Home'
 import Principles from './pages/Principles'
 import Projects from './pages/Projects'
 import Activities from './pages/Activities'
+import References from './pages/References'
 
 function App() {
   const [activePage, setActivePage] = useState('values')
@@ -16,6 +17,8 @@ function App() {
         return <Projects />
       case 'services':
         return <Activities />
+      case 'references':
+        return <References />
       default:
         return <Home />
     }

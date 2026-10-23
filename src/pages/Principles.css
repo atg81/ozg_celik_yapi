@@ -10,7 +10,8 @@
 /* 1. KOYU LACİVERT HERO SEKTÖRÜ (#12212F FULL-WIDTH BACKDROP) */
 .principles-hero-section {
   width: 100%;
-  background-color: var(--color-primary); /* #12212F */
+  background-color: var(--color-primary);
+  /* #12212F */
   padding-top: 70px;
   padding-bottom: 70px;
 }
@@ -38,7 +39,8 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--color-accent); /* #8BAE32 */
+  color: var(--color-accent);
+  /* #8BAE32 */
 }
 
 .principles-header-line {
@@ -52,7 +54,8 @@
   font-size: 44px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--color-white); /* #FFFFFF */
+  color: var(--color-white);
+  /* #FFFFFF */
   text-transform: uppercase;
   line-height: 1.15;
   margin-bottom: 20px;
@@ -63,7 +66,8 @@
   font-size: 18px;
   font-weight: 400;
   line-height: 1.65;
-  color: var(--color-neutral); /* #EEF1F2 */
+  color: var(--color-neutral);
+  /* #EEF1F2 */
   max-width: 920px;
 }
 
