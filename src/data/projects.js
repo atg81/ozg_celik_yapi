@@ -15,7 +15,7 @@ import galeriImg from '../assets/images/project/galeri.jpeg'
  */
 export const featuredProject = {
   id: 'trabzon-yuzme-havuzu',
-  name: 'Mehmet Akif Ersoy Yüzme Havuzu',
+  name: '2011 EYOF Açılır Kapanır Yüzme Havuzu',
   location: 'Ortahisar / Trabzon',
   year: 2010,
   tonnage: 960,
@@ -31,7 +31,7 @@ export const featuredProject = {
 export const referenceProjects = [
   {
     id: 'akfirat-f2-evleri',
-    name: 'Akfırat F2 Evleri',
+    name: 'F-2 Evleri / Akfırat-Tuzla',
     location: 'Tuzla / İstanbul',
     year: 1900,
     tonnage: 1620,
@@ -40,8 +40,8 @@ export const referenceProjects = [
   },
   {
     id: 'ataturk-havalimani-hangar',
-    name: 'Atatürk Havalimanı Hangar Binası',
-    location: 'Bakırköy / İstanbul',
+    name: 'Atatürk Havalimanı Uçak Bakım Hangar Binası',
+    location: 'Yeşilköy / İstanbul',
     year: 1900,
     tonnage: 220,
     image: ataturkImg,
@@ -50,9 +50,9 @@ export const referenceProjects = [
   {
     id: 'tirsan-treyler-fabrika',
     name: 'Tırsan Treyler Fabrika Binası',
-    location: 'Arifiye / Sakarya',
+    location: 'Adapazarı / Sakarya',
     year: 1900,
-    tonnage: 0,
+    tonnage: 220,
     image: tirsanImg,
     detailPath: null
   },
@@ -67,7 +67,7 @@ export const referenceProjects = [
   },
   {
     id: 'kutahya-dpu-olimpik-havuz',
-    name: 'Kütahya Dumlupınar Üniversitesi Tam Olimpik Yüzme Havuzu',
+    name: 'Dumlupınar Üniversitesi Tam Olimpik Yüzme Havuzu',
     location: 'Merkez / Kütahya',
     year: 1900,
     tonnage: 340,
@@ -76,8 +76,8 @@ export const referenceProjects = [
   },
   {
     id: 'karsu-masukiye-soguk-hava',
-    name: 'Karsu Maşukiye Soğuk Hava Deposu',
-    location: 'Kartepe / Kocaeli',
+    name: 'Soğuk Hava Deposu',
+    location: 'Maşukiye / İzmit',
     year: 1900,
     tonnage: 130,
     image: masukiyeImg,
@@ -85,16 +85,16 @@ export const referenceProjects = [
   },
   {
     id: 'tekirdag-yari-olimpik-havuz',
-    name: 'Tekirdağ Yarı Olimpik Yüzme Havuzu',
-    location: 'Tekirdağ',
+    name: 'Yarı Olimpik Yüzme Havuzu',
+    location: 'Süleymanpaşa / Tekirdağ',
     year: 1900,
-    tonnage: 0,
+    tonnage: 350,
     image: tekirdagImg,
     detailPath: null
   },
   {
     id: 'bafra-yari-olimpik-havuz',
-    name: 'Bafra Yarı Olimpik Yüzme Havuzu',
+    name: 'Yarı Olimpik Yüzme Havuzu',
     location: 'Bafra / Samsun',
     year: 1900,
     tonnage: 280,

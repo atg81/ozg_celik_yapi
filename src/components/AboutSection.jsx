@@ -1,6 +1,6 @@
 import logoImg from '../assets/images/logo/özg_celik_yapi_logo.png'
-import ortaImg from '../assets/images/home/orta.jpeg'
-import sonImg from '../assets/images/home/son.jpeg'
+import ortaImg from '../assets/images/ana_sayfa/orta.jpeg'
+import sonImg from '../assets/images/ana_sayfa/son.jpeg'
 import './AboutSection.css'
 
 export default function AboutSection() {

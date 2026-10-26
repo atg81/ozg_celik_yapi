@@ -67,20 +67,19 @@ export default function Contact() {
                 <li className="contact-info-item">
                   <span className="contact-info-label">TELEFON HATTI</span>
                   <a href="tel:+903124408800" className="contact-info-value contact-info-link">
-                    +90 (312) 440 88 00 (Pbx)
+                    +90 (534) 778 83 57 (Pbx)
                   </a>
                 </li>
                 <li className="contact-info-item">
                   <span className="contact-info-label">E-POSTA</span>
                   <a href="mailto:info@vizyoncelik.com.tr" className="contact-info-value contact-info-link">
-                    info@vizyoncelik.com.tr
+                    ozgcelikozgurunal@hotmail.com
                   </a>
                 </li>
                 <li className="contact-info-item">
                   <span className="contact-info-label">ÇALIŞMA SAATLERİ</span>
                   <span className="contact-info-value">
-                    Hafta içi: 08:00 – 18:00<br />
-                    Cumartesi: 08:30 – 13:00
+                    08:00 – 18:00
                   </span>
                 </li>
               </ul>
