@@ -1,4 +1,4 @@
-import logoImg from '../assets/images/logo/özg_celik_yapi_logo.png'
+import logoImg from '../assets/images/logo/özg_celik_yapi_logo_kapali.png'
 import ortaImg from '../assets/images/ana_sayfa/orta.jpeg'
 import sonImg from '../assets/images/ana_sayfa/son.jpeg'
 import './AboutSection.css'

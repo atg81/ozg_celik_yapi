@@ -1,4 +1,4 @@
-import kapakImg from '../assets/images/kapak/kapak.jpeg'
+import kapakImg from '../assets/images/kapak/kapa_5.jpeg'
 import './Hero.css'
 
 export default function Hero() {

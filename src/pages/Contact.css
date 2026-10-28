@@ -20,16 +20,7 @@
   overflow: hidden;
 }
 
-/* İnce dekoratif çizgi — sol kenar */
-.contact-hero::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  background-color: var(--color-accent);
-}
+
 
 .contact-hero-container {
   max-width: 1200px;
