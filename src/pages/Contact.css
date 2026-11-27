@@ -23,9 +23,9 @@
 
 
 .contact-hero-container {
-  max-width: 1200px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 60px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
@@ -34,7 +34,7 @@
 
 .contact-hero-left {
   flex: 1;
-  max-width: 680px;
+  max-width: 800px;
 }
 
 .contact-hero-eyebrow {
@@ -114,12 +114,12 @@
 }
 
 .contact-content-container {
-  max-width: 1200px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 60px;
   display: grid;
   grid-template-columns: 1fr 1.45fr;
-  gap: 40px;
+  gap: 48px;
   align-items: start;
 }
 
