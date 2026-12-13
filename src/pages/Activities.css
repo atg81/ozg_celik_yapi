@@ -19,6 +19,10 @@
   background-color: var(--color-primary);
   position: relative;
   overflow: hidden;
+  /* İlk ekran: ekran yüksekliğini doldurur, içerik dikeyde ortalanır */
+  min-height: var(--first-screen-height);
+  display: flex;
+  align-items: center;
 }
 
 /* Subtle technical grid overlay */
@@ -40,6 +44,7 @@
   max-width: 1600px;
   margin: 0 auto;
   padding: 80px 60px 72px;
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr 420px;
   gap: 80px;

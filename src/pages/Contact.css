@@ -18,6 +18,10 @@
   padding: 72px 0 64px;
   position: relative;
   overflow: hidden;
+  /* İlk ekran: ekran yüksekliğini doldurur, içerik dikeyde ortalanır */
+  min-height: var(--first-screen-height);
+  display: flex;
+  align-items: center;
 }
 
 
@@ -26,6 +30,7 @@
   max-width: 1600px;
   margin: 0 auto;
   padding: 0 60px;
+  width: 100%;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;

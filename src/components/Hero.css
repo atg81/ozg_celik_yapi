@@ -3,7 +3,7 @@
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: calc(100vh - 84px);
+  min-height: var(--first-screen-height);
   background-size: cover;
   background-position: center 100%;
   background-repeat: no-repeat;

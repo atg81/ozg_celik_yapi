@@ -14,6 +14,10 @@
 .projects-header-section {
   background-color: var(--color-white);
   padding: 80px 0 56px;
+  /* İlk ekran: ekran yüksekliğini doldurur, içerik dikeyde ortalanır */
+  min-height: var(--first-screen-height);
+  display: flex;
+  align-items: center;
 }
 
 .projects-header-container {
@@ -21,6 +25,7 @@
   margin: 0 auto;
   padding: 0 60px;
   text-align: center;
+  width: 100%;
 }
 
 .projects-page-title {

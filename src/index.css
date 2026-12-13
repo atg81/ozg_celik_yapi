@@ -8,6 +8,11 @@
   --font-inter: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-sora: 'Sora', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
+  /* Navbar'ın gerçek yüksekliği: 84px (.navbar-container) + 1px alt çizgi (.navbar-header) */
+  --navbar-height: 85px;
+  /* Sayfaların ilk ekran alanı: görünür ekran yüksekliği − navbar */
+  --first-screen-height: calc(100vh - var(--navbar-height));
+
   font-family: var(--font-inter);
   line-height: 1.5;
   font-weight: 400;
@@ -17,6 +22,13 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobil tarayıcılarda adres çubuğu açıkken de ilk ekranın kesilmemesi için */
+@supports (height: 100svh) {
+  :root {
+    --first-screen-height: calc(100svh - var(--navbar-height));
+  }
 }
 
 html {
