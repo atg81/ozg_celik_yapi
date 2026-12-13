@@ -74,6 +74,7 @@ export const featuredReferences = [
     location: 'Ortahisar / Trabzon',
     tonnage: '960 TON',
     year: 2010,
+    showYear: true, // Yapım yılı yalnızca doğrulanmış projelerde gösterilir
     image: trabzonImg,
   },
   {

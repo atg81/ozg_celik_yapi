@@ -51,12 +51,14 @@ export default function Projects() {
                     {featuredProject.tonnage} TON
                   </span>
                 </div>
-                <div className="projects-featured-meta-item">
-                  <span className="projects-featured-meta-label">YAPIM YILI</span>
-                  <span className="projects-featured-meta-value">
-                    {featuredProject.year}
-                  </span>
-                </div>
+                {featuredProject.showYear && (
+                  <div className="projects-featured-meta-item">
+                    <span className="projects-featured-meta-label">YAPIM YILI</span>
+                    <span className="projects-featured-meta-value">
+                      {featuredProject.year}
+                    </span>
+                  </div>
+                )}
               </div>
 
               <button
@@ -99,7 +101,6 @@ export default function Projects() {
                     <span className="projects-card-location">
                       {project.location}
                     </span>
-                    <span className="projects-card-year">{project.year}</span>
                   </div>
 
                   <h3 className="projects-card-name">{project.name}</h3>

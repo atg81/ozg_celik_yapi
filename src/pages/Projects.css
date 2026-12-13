@@ -293,12 +293,6 @@
   flex-shrink: 0;
 }
 
-.projects-card-year {
-  font-family: var(--font-inter);
-  font-size: 0.75rem;
-  color: rgba(18, 33, 47, 0.45);
-}
-
 .projects-card-name {
   font-family: var(--font-sora);
   font-size: 1rem;

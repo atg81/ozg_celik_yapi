@@ -97,10 +97,12 @@ export default function References() {
                         {project.tonnage}
                       </span>
                     </div>
-                    <div className="references-card-meta-item">
-                      <span className="references-card-meta-label">YAPIM YILI</span>
-                      <span className="references-card-meta-value">{project.year}</span>
-                    </div>
+                    {project.showYear && (
+                      <div className="references-card-meta-item">
+                        <span className="references-card-meta-label">YAPIM YILI</span>
+                        <span className="references-card-meta-value">{project.year}</span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="references-card-spacer" />

@@ -18,6 +18,7 @@ export const featuredProject = {
   name: '2011 EYOF Açılır Kapanır Yüzme Havuzu',
   location: 'Ortahisar / Trabzon',
   year: 2010,
+  showYear: true, // Yapım yılı yalnızca doğrulanmış projelerde gösterilir
   tonnage: 960,
   image: trabzonImg,
   description:
