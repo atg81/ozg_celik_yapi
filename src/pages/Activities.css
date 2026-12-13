@@ -193,10 +193,10 @@
   max-width: 680px;
 }
 
-/* ── Üst üç hizmet: Proje, Tasarım, İmalat ── */
+/* ── Üst üç hizmet: 1. satır Proje + Tasarım, 2. satır İmalat (tam genişlik) ── */
 .activities-services-top {
   display: grid;
-  grid-template-columns: 1fr 1fr 1.6fr;
+  grid-template-columns: 1fr 1fr;
   gap: 24px;
   margin-bottom: 24px;
 }
@@ -254,12 +254,13 @@
   color: #4a5568;
 }
 
-/* ── İMALAT: büyük / featured kart ── */
+/* ── İMALAT: büyük / featured kart — kendi satırında tam genişlik ── */
 .activities-service-featured {
+  grid-column: 1 / -1;
   background-color: var(--color-primary);
   border: 1px solid rgba(255, 255, 255, 0.06);
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1.3fr;
   overflow: hidden;
   transition: box-shadow 0.25s ease;
 }
@@ -269,7 +270,7 @@
 }
 
 .activities-featured-content {
-  padding: 36px 32px;
+  padding: 48px 56px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -313,6 +314,7 @@
   line-height: 1.7;
   color: rgba(238, 241, 242, 0.78);
   margin-bottom: 20px;
+  max-width: 560px;
 }
 
 .activities-featured-tags {
@@ -336,11 +338,15 @@
 .activities-featured-image-wrapper {
   width: 100%;
   height: 100%;
-  min-height: 320px;
+  min-height: 380px;
   overflow: hidden;
+  position: relative;
 }
 
+/* Görsel satır yüksekliğini büyütmez; içerik yüksekliğine göre kırpılarak alanı doldurur */
 .activities-featured-image {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -469,13 +475,11 @@
   }
 
   .activities-services-top {
-    grid-template-columns: 1fr 1fr;
     gap: 20px;
   }
 
-  .activities-service-featured {
-    grid-column: 1 / -1;
-    grid-row: 2;
+  .activities-featured-content {
+    padding: 36px 32px;
   }
 
   .activities-services-bottom {
@@ -524,6 +528,11 @@
   .activities-service-featured {
     grid-column: auto;
     grid-template-columns: 1fr;
+  }
+
+  /* Tek sütunda görsel önceki gibi kendi oranıyla gösterilir */
+  .activities-featured-image {
+    position: static;
   }
 
   .activities-featured-image-wrapper {
