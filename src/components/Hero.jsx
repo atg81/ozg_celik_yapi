@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import kapakImg from '../assets/images/kapak/kapa_5.jpeg'
 import './Hero.css'
 
@@ -24,9 +25,9 @@ export default function Hero() {
           </p>
 
           <div className="hero-actions">
-            <a href="/projeler" className="btn-hero-primary">
+            <Link to="/projelerimiz" className="btn-hero-primary">
               PROJELERİMİZİ İNCELE
-            </a>
+            </Link>
             <a href="#hakkimizda" onClick={handleScrollToAbout} className="btn-hero-secondary">
               HAKKIMIZDA
             </a>

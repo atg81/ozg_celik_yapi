@@ -1,65 +1,47 @@
-import { useState } from 'react'
+import { Link, NavLink } from 'react-router'
 import logo from '../assets/images/logo/özg_celik_yapi_logo.png'
 import './Navbar.css'
 
 const NAV_ITEMS = [
-  { id: 'home', label: 'ANA SAYFA' },
-  { id: 'values', label: 'İLKELERİMİZ DEĞERLERİMİZ' },
-  { id: 'projects', label: 'PROJELER' },
-  { id: 'services', label: 'FAALİYET ALANLARI' },
-  { id: 'references', label: 'REFERANSLAR' },
-  { id: 'contact', label: 'İLETİŞİM' }
+  { id: 'home', label: 'ANA SAYFA', to: '/' },
+  { id: 'values', label: 'İLKELERİMİZ DEĞERLERİMİZ', to: '/ilkelerimiz-ve-degerlerimiz' },
+  { id: 'projects', label: 'PROJELER', to: '/projelerimiz' },
+  { id: 'services', label: 'FAALİYET ALANLARI', to: '/faaliyet-alanlari' },
+  { id: 'references', label: 'REFERANSLAR', to: '/referanslarimiz' },
+  { id: 'contact', label: 'İLETİŞİM', to: '/iletisim' }
 ]
 
-export default function Navbar({ activeItem, onNavigate, onTeklifClick, teklifBtnRef }) {
-  const [internalActive, setInternalActive] = useState('home')
-  const currentActive = activeItem !== undefined ? activeItem : internalActive
-
-  const handleNavClick = (id) => {
-    if (onNavigate) {
-      onNavigate(id)
-    } else {
-      setInternalActive(id)
-    }
-  }
-
+export default function Navbar({ onTeklifClick, teklifBtnRef }) {
   return (
     <header className="navbar-header">
       <div className="navbar-container">
         {/* Sol Bölüm: Logo */}
-        <a
-          href="#"
+        <Link
+          to="/"
           className="navbar-brand"
           aria-label="ÖZG ÇELİK YAPI Ana Sayfa"
-          onClick={(e) => {
-            e.preventDefault()
-            handleNavClick('home')
-          }}
         >
           <img
             src={logo}
             alt="ÖZG ÇELİK YAPI Logo"
             className="navbar-logo"
           />
-        </a>
+        </Link>
 
         {/* Orta Bölüm: Navigasyon Menüsü */}
         <nav className="navbar-nav-wrapper">
           <ul className="navbar-nav">
-            {NAV_ITEMS.map((item) => {
-              const isActive = currentActive === item.id
-              return (
-                <li key={item.id} className="navbar-item">
-                  <button
-                    type="button"
-                    className={`navbar-link ${isActive ? 'active' : ''}`}
-                    onClick={() => handleNavClick(item.id)}
-                  >
-                    {item.label}
-                  </button>
-                </li>
-              )
-            })}
+            {NAV_ITEMS.map((item) => (
+              <li key={item.id} className="navbar-item">
+                <NavLink
+                  to={item.to}
+                  end={item.to === '/'}
+                  className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}
+                >
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
           </ul>
         </nav>
 
