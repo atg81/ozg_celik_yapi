@@ -9,6 +9,13 @@ import './ProjectDetail.css'
 const pad = (n) => String(n).padStart(2, '0')
 const formatTonnage = (t) => `${t.toLocaleString('tr-TR')} TON`
 
+// Kapak, ilk ekranı (ekran yüksekliği − navbar) "object-fit: cover" ile doldurur.
+// Dikey ekranlarda görsel yüksekliğe göre büyütüldüğü için gereken genişlik
+// ekran genişliğinden fazladır: max(ekran genişliği, alan yüksekliği × görsel oranı).
+// 85px = index.css'teki --navbar-height (sizes içinde CSS değişkeni kullanılamaz).
+const coverSizes = (photo) =>
+  `max(100vw, calc((100vh - 85px) * ${(photo.width / photo.height).toFixed(4)}))`
+
 /**
  * Proje detay sayfası — /projelerimiz/:slug
  * 9 ana projenin tamamı bu tek sayfa ile gösterilir; veriler src/data/projects.js'ten gelir.
@@ -45,7 +52,7 @@ export default function ProjectDetail() {
             className="pd-hero-bg"
             src={cover.src}
             srcSet={cover.srcSet}
-            sizes="100vw"
+            sizes={coverSizes(cover)}
             width={cover.width}
             height={cover.height}
             alt=""

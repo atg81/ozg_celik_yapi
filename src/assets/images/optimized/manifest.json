@@ -1677,50 +1677,6 @@
         ]
       },
       {
-        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 001.jpg.jpeg",
-        "name": "izmir-universite-2005-kapali-spor-salonu-001",
-        "width": 1600,
-        "height": 1200,
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 002.jpg.jpeg",
-        "name": "izmir-universite-2005-kapali-spor-salonu-002",
-        "width": 1600,
-        "height": 1200,
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 003.jpg.jpeg",
-        "name": "izmir-universite-2005-kapali-spor-salonu-003",
-        "width": 1600,
-        "height": 1200,
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 005.jpg.jpeg",
-        "name": "izmir-universite-2005-kapali-spor-salonu-005",
-        "width": 1600,
-        "height": 1200,
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
         "source": "radyal kapak-2.jpg.jpeg",
         "name": "radyal-kapak-2",
         "width": 1600,
@@ -2022,7 +1978,52 @@
         ]
       }
     ],
-    "gallery/spor-salonu-izmir": [],
+    "gallery/spor-salonu-izmir": [
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 001.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-001",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 002.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-002",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 003.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-003",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 005.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-005",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
     "gallery/spor-salonu-karabuk": [
       {
         "source": "20141014_145847.jpg.jpeg",
