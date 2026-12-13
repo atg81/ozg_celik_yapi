@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import './Projects.css'
 import { featuredProject, referenceProjects, galleryData } from '../data/projects'
 
@@ -61,19 +62,9 @@ export default function Projects() {
                 )}
               </div>
 
-              <button
-                type="button"
-                className="projects-featured-btn"
-                disabled={!featuredProject.detailPath}
-                aria-disabled={!featuredProject.detailPath}
-                onClick={() => {
-                  if (featuredProject.detailPath) {
-                    // İleride detay sayfasına yönlendirme buradan yapılacak
-                  }
-                }}
-              >
+              <Link to={featuredProject.detailPath} className="projects-featured-btn">
                 PROJEYİ İNCELE →
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -116,18 +107,9 @@ export default function Projects() {
 
                   <div className="projects-card-spacer" />
 
-                  <button
-                    type="button"
-                    className="projects-card-link"
-                    aria-disabled={!project.detailPath}
-                    onClick={() => {
-                      if (project.detailPath) {
-                        // İleride detay sayfasına yönlendirme buradan yapılacak
-                      }
-                    }}
-                  >
+                  <Link to={project.detailPath} className="projects-card-link">
                     DETAYLARI İNCELE →
-                  </button>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -145,18 +127,9 @@ export default function Projects() {
                   <p className="projects-gallery-subtitle">
                     {galleryData.subtitle}
                   </p>
-                  <button
-                    type="button"
-                    className="projects-gallery-link"
-                    aria-disabled={!galleryData.galleryPath}
-                    onClick={() => {
-                      if (galleryData.galleryPath) {
-                        // İleride galeri sayfasına yönlendirme buradan yapılacak
-                      }
-                    }}
-                  >
+                  <Link to={galleryData.galleryPath} className="projects-gallery-link">
                     GALERİYİ İNCELE →
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

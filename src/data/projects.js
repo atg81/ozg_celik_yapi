@@ -11,6 +11,15 @@ import bafraImg from '../assets/images/project/bafra.jpeg'
 import galeriImg from '../assets/images/project/galeri.jpeg'
 
 /**
+ * Proje alanları:
+ *  - location         : Projeler sayfasındaki kartlarda gösterilen konum (mevcut veri)
+ *  - verifiedLocation : Detay sayfasında gösterilen, doğrulanmış konum; bilinmiyorsa null
+ *  - slug / detailPath: Detay sayfasının adresi (/projelerimiz/<slug>)
+ *  - photoFolder      : Optimize fotoğrafların klasörü (src/assets/images/optimized/…)
+ *  - cover            : Detay sayfası üst görseli (images/project/ klasöründeki kapak)
+ */
+
+/**
  * Öne çıkan proje verisi
  */
 export const featuredProject = {
@@ -23,7 +32,11 @@ export const featuredProject = {
   image: trabzonImg,
   description:
     'Trabzon\'un Ortahisar ilçesinde gerçekleştirilen Mehmet Akif Ersoy Yüzme Havuzu projesi, ÖZG ÇELİK YAPI\'nın yapısal çelik alanındaki tecrübesini yansıtan uygulamalarından biridir. Projede toplam 960 ton çelik konstrüksiyon çalışması gerçekleştirilmiştir.',
-  detailPath: null // Detay sayfası henüz oluşturulmadı
+  verifiedLocation: 'Trabzon',
+  slug: 'trabzon-eyof-yuzme-havuzu',
+  photoFolder: 'projects/trabzon',
+  cover: 'trabzon.jpeg',
+  detailPath: '/projelerimiz/trabzon-eyof-yuzme-havuzu'
 }
 
 /**
@@ -37,7 +50,11 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 1620,
     image: akfiratImg,
-    detailPath: null
+    verifiedLocation: 'Akfırat / Tuzla',
+    slug: 'f2-evleri-akfirat-tuzla',
+    photoFolder: 'projects/f2-evleri',
+    cover: 'akfirat_f_2_evleri.jpeg',
+    detailPath: '/projelerimiz/f2-evleri-akfirat-tuzla'
   },
   {
     id: 'ataturk-havalimani-hangar',
@@ -46,7 +63,11 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 220,
     image: ataturkImg,
-    detailPath: null
+    verifiedLocation: 'Yeşilköy / İstanbul',
+    slug: 'ataturk-havalimani-ucak-bakim-hangari',
+    photoFolder: 'projects/ataturk-havalimani',
+    cover: 'ataturk_havalimani.jpeg',
+    detailPath: '/projelerimiz/ataturk-havalimani-ucak-bakim-hangari'
   },
   {
     id: 'tirsan-treyler-fabrika',
@@ -55,7 +76,11 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 220,
     image: tirsanImg,
-    detailPath: null
+    verifiedLocation: null,
+    slug: 'tirsan-treyler-fabrika-binasi',
+    photoFolder: 'projects/tirsan',
+    cover: 'tirsan.jpeg',
+    detailPath: '/projelerimiz/tirsan-treyler-fabrika-binasi'
   },
   {
     id: 'oz-treyler-fabrika',
@@ -64,7 +89,11 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 250,
     image: ozTreylerImg,
-    detailPath: null
+    verifiedLocation: null,
+    slug: 'oz-treyler-fabrika-binasi',
+    photoFolder: 'projects/oz-treyler',
+    cover: 'oz_treyler.jpeg',
+    detailPath: '/projelerimiz/oz-treyler-fabrika-binasi'
   },
   {
     id: 'kutahya-dpu-olimpik-havuz',
@@ -73,7 +102,11 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 340,
     image: kutahyaImg,
-    detailPath: null
+    verifiedLocation: null,
+    slug: 'dumlupinar-universitesi-olimpik-yuzme-havuzu',
+    photoFolder: 'projects/dumlupinar-havuz',
+    cover: 'kutahya_dpu.jpeg',
+    detailPath: '/projelerimiz/dumlupinar-universitesi-olimpik-yuzme-havuzu'
   },
   {
     id: 'karsu-masukiye-soguk-hava',
@@ -82,25 +115,37 @@ export const referenceProjects = [
     year: 1900,
     tonnage: 130,
     image: masukiyeImg,
-    detailPath: null
+    verifiedLocation: null,
+    slug: 'soguk-hava-deposu',
+    photoFolder: 'projects/soguk-hava-deposu',
+    cover: 'masukiye.jpeg',
+    detailPath: '/projelerimiz/soguk-hava-deposu'
   },
   {
     id: 'tekirdag-yari-olimpik-havuz',
-    name: 'Yarı Olimpik Yüzme Havuzu',
+    name: 'Yarı Olimpik Yüzme Havuzu – Tekirdağ',
     location: 'Süleymanpaşa / Tekirdağ',
     year: 1900,
     tonnage: 350,
     image: tekirdagImg,
-    detailPath: null
+    verifiedLocation: 'Tekirdağ',
+    slug: 'tekirdag-yari-olimpik-yuzme-havuzu',
+    photoFolder: 'projects/tekirdag-havuz',
+    cover: 'tekirdag.jpeg',
+    detailPath: '/projelerimiz/tekirdag-yari-olimpik-yuzme-havuzu'
   },
   {
     id: 'bafra-yari-olimpik-havuz',
-    name: 'Yarı Olimpik Yüzme Havuzu',
+    name: 'Yarı Olimpik Yüzme Havuzu – Samsun',
     location: 'Bafra / Samsun',
     year: 1900,
     tonnage: 280,
     image: bafraImg,
-    detailPath: null
+    verifiedLocation: 'Samsun',
+    slug: 'samsun-yari-olimpik-yuzme-havuzu',
+    photoFolder: 'projects/samsun-havuz',
+    cover: 'bafra.jpeg',
+    detailPath: '/projelerimiz/samsun-yari-olimpik-yuzme-havuzu'
   }
 ]
 
@@ -111,5 +156,11 @@ export const galleryData = {
   image: galeriImg,
   title: 'GALERİ',
   subtitle: 'TÜM İŞLERİMİZİ KEŞFEDİN',
-  galleryPath: null // Galeri sayfası henüz oluşturulmadı
+  galleryPath: '/galerimiz'
 }
+
+/**
+ * Detay sayfaları için 9 ana projenin sabit sırası:
+ * öne çıkan proje + 8 referans proje
+ */
+export const allProjects = [featuredProject, ...referenceProjects]

@@ -169,6 +169,7 @@
 
 .projects-featured-btn {
   display: inline-flex;
+  line-height: normal; /* <button> iken sahip olduğu satır yüksekliği korunur */
   align-items: center;
   gap: 8px;
   margin-top: 8px;
@@ -333,6 +334,7 @@
 
 .projects-card-link {
   font-family: var(--font-inter);
+  line-height: normal; /* <button> iken sahip olduğu satır yüksekliği korunur */
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--color-secondary);
@@ -429,6 +431,7 @@
 
 .projects-gallery-link {
   font-family: var(--font-inter);
+  line-height: normal; /* <button> iken sahip olduğu satır yüksekliği korunur */
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--color-accent);

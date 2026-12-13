@@ -1,0 +1,209 @@
+/* =============================================
+   LIGHTBOX — Lightbox.css
+   ÖZG ÇELİK YAPI — Tam ekran fotoğraf görüntüleyici
+   Tüm seçiciler lightbox-* önekiyle başlar.
+   ============================================= */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2100; /* navbar (1000) ve teklif modalının (2000) üstünde */
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  background-color: rgba(9, 17, 24, 0.96);
+  color: var(--color-white);
+  overscroll-behavior: contain;
+  /* Yatay kaydırmayı tarayıcı değil Lightbox işler (fotoğraf geçişi);
+     böylece mobilde sağa kaydırma tarayıcının "geri git" hareketini tetiklemez.
+     İki parmakla yakınlaştırma açık kalır. */
+  touch-action: pan-y pinch-zoom;
+  animation: lb-in 0.18s ease forwards;
+}
+
+@keyframes lb-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─── ÜST ÇUBUK ─── */
+.lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 24px 14px 32px;
+}
+
+.lightbox-caption {
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.lightbox-title {
+  font-family: var(--font-sora);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--color-white);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lightbox-counter {
+  font-family: var(--font-sora);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.lightbox-close {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-white);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.lightbox-close:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+/* ─── FOTOĞRAF ALANI ─── */
+.lightbox-stage {
+  position: relative;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 104px 40px;
+}
+
+/* Yükleniyor göstergesi — fotoğraf yüklenince üstü kapanır */
+.lightbox-stage::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.12);
+  border-top-color: var(--color-accent);
+  animation: lb-spin 0.8s linear infinite;
+}
+
+@keyframes lb-spin {
+  to { transform: rotate(360deg); }
+}
+
+.lightbox-image {
+  position: relative;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 2px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  user-select: none;
+  -webkit-user-drag: none;
+  animation: lb-photo-in 0.25s ease;
+}
+
+@keyframes lb-photo-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─── ÖNCEKİ / SONRAKİ ─── */
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin-top: -28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(18, 33, 47, 0.6);
+  color: var(--color-white);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.lightbox-nav:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.lightbox-nav--prev { left: 28px; }
+.lightbox-nav--next { right: 28px; }
+
+.lightbox-close:focus-visible,
+.lightbox-nav:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* ─── MOBİL ─── */
+@media (max-width: 768px) {
+  .lightbox-topbar {
+    padding: 12px 12px 10px 20px;
+  }
+
+  .lightbox-caption {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .lightbox-title {
+    font-size: 0.85rem;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Oklar fotoğrafın üstüne binmesin: alt köşelere alınır */
+  .lightbox-stage {
+    padding: 4px 8px 92px;
+  }
+
+  .lightbox-nav {
+    top: auto;
+    bottom: 20px;
+    margin-top: 0;
+    width: 52px;
+    height: 52px;
+  }
+
+  .lightbox-nav--prev { left: calc(50% - 68px); }
+  .lightbox-nav--next { right: calc(50% - 68px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox,
+  .lightbox-image {
+    animation: none;
+  }
+}

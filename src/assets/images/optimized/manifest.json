@@ -1,0 +1,2251 @@
+{
+  "generatedBy": "scripts/optimize-images.mjs",
+  "widths": [
+    480,
+    960,
+    1600
+  ],
+  "folders": {
+    "projects/ataturk-havalimani": [
+      {
+        "source": "IMG_0019.JPG.jpeg",
+        "name": "img-0019",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0020.JPG.jpeg",
+        "name": "img-0020",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0021.JPG.jpeg",
+        "name": "img-0021",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0022.JPG.jpeg",
+        "name": "img-0022",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0027.JPG.jpeg",
+        "name": "img-0027",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0029.JPG.jpeg",
+        "name": "img-0029",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0031.JPG.jpeg",
+        "name": "img-0031",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0032.JPG.jpeg",
+        "name": "img-0032",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0033.JPG.jpeg",
+        "name": "img-0033",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0036.JPG.jpeg",
+        "name": "img-0036",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/dumlupinar-havuz": [
+      {
+        "source": "IMG_0192.JPG.jpeg",
+        "name": "img-0192",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0193.JPG.jpeg",
+        "name": "img-0193",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0195.JPG.jpeg",
+        "name": "img-0195",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0196.JPG.jpeg",
+        "name": "img-0196",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0198.JPG.jpeg",
+        "name": "img-0198",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0199.JPG.jpeg",
+        "name": "img-0199",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0201.JPG.jpeg",
+        "name": "img-0201",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0202.JPG.jpeg",
+        "name": "img-0202",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0205.JPG.jpeg",
+        "name": "img-0205",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0206.JPG.jpeg",
+        "name": "img-0206",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/f2-evleri": [
+      {
+        "source": "F2- 32.jpg.jpeg",
+        "name": "f2-32",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-1.jpg.jpeg",
+        "name": "f2-1",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-2.jpg.jpeg",
+        "name": "f2-2",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-5.jpg.jpeg",
+        "name": "f2-5",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-6.jpg.jpeg",
+        "name": "f2-6",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-11.jpg.jpeg",
+        "name": "f2-11",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-12.jpg.jpeg",
+        "name": "f2-12",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-13.jpg.jpeg",
+        "name": "f2-13",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-14.jpg.jpeg",
+        "name": "f2-14",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-17.jpg.jpeg",
+        "name": "f2-17",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-19.jpg.jpeg",
+        "name": "f2-19",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-23.jpg.jpeg",
+        "name": "f2-23",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-25.jpg.jpeg",
+        "name": "f2-25",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "F2-27.jpg.jpeg",
+        "name": "f2-27",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/oz-treyler": [
+      {
+        "source": "ÖZ-TREYLER 001.jpg.jpeg",
+        "name": "oz-treyler-001",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 002.jpg.jpeg",
+        "name": "oz-treyler-002",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 003.jpg.jpeg",
+        "name": "oz-treyler-003",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 005.jpg.jpeg",
+        "name": "oz-treyler-005",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 006.jpg.jpeg",
+        "name": "oz-treyler-006",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 010.jpg.jpeg",
+        "name": "oz-treyler-010",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 012.jpg.jpeg",
+        "name": "oz-treyler-012",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 014.jpg.jpeg",
+        "name": "oz-treyler-014",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 016.jpg.jpeg",
+        "name": "oz-treyler-016",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ÖZ-TREYLER 018.jpg.jpeg",
+        "name": "oz-treyler-018",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/samsun-havuz": [
+      {
+        "source": "20140920_121009.jpg.jpeg",
+        "name": "20140920-121009",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG-20140816-WA0002.jpg.jpeg",
+        "name": "img-20140816-wa0002",
+        "width": 720,
+        "height": 960,
+        "widths": [
+          480,
+          720
+        ]
+      },
+      {
+        "source": "IMG-20140816-WA0004.jpg.jpeg",
+        "name": "img-20140816-wa0004",
+        "width": 1280,
+        "height": 960,
+        "widths": [
+          480,
+          960,
+          1280
+        ]
+      },
+      {
+        "source": "IMG-20140816-WA0011.jpg.jpeg",
+        "name": "img-20140816-wa0011",
+        "width": 960,
+        "height": 1280,
+        "widths": [
+          480,
+          960
+        ]
+      },
+      {
+        "source": "IMG-20140912-WA0011.jpg.jpeg",
+        "name": "img-20140912-wa0011",
+        "width": 1280,
+        "height": 720,
+        "widths": [
+          480,
+          960,
+          1280
+        ]
+      },
+      {
+        "source": "IMG-20140912-WA0015.jpg.jpeg",
+        "name": "img-20140912-wa0015",
+        "width": 1280,
+        "height": 720,
+        "widths": [
+          480,
+          960,
+          1280
+        ]
+      }
+    ],
+    "projects/soguk-hava-deposu": [
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 002.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-002",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 003.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-003",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 004.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-004",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 005.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-005",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 006.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-006",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "KARSU MAŞUKİYE SOGUK HAVA DEPOSU 007.jpg.jpeg",
+        "name": "karsu-masukiye-soguk-hava-deposu-007",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/tekirdag-havuz": [
+      {
+        "source": "DSCF0408.JPG.jpeg",
+        "name": "dscf0408",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0411.JPG.jpeg",
+        "name": "dscf0411",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0412.JPG.jpeg",
+        "name": "dscf0412",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0414.JPG.jpeg",
+        "name": "dscf0414",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0415.JPG.jpeg",
+        "name": "dscf0415",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0416.JPG.jpeg",
+        "name": "dscf0416",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0417.JPG.jpeg",
+        "name": "dscf0417",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0421.JPG.jpeg",
+        "name": "dscf0421",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0425.JPG.jpeg",
+        "name": "dscf0425",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0427.JPG.jpeg",
+        "name": "dscf0427",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0429.JPG.jpeg",
+        "name": "dscf0429",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0430.JPG.jpeg",
+        "name": "dscf0430",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0434.JPG.jpeg",
+        "name": "dscf0434",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0435.JPG.jpeg",
+        "name": "dscf0435",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0441.JPG.jpeg",
+        "name": "dscf0441",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0442.JPG.jpeg",
+        "name": "dscf0442",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0446.JPG.jpeg",
+        "name": "dscf0446",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0448.JPG.jpeg",
+        "name": "dscf0448",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/tirsan": [
+      {
+        "source": "daf tırsan 014.jpg.jpeg",
+        "name": "daf-tirsan-014",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "daf tırsan 016.jpg.jpeg",
+        "name": "daf-tirsan-016",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "daf tırsan 018.jpg.jpeg",
+        "name": "daf-tirsan-018",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 024.jpg.jpeg",
+        "name": "diger-024",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 025.jpg.jpeg",
+        "name": "diger-025",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 026.jpg.jpeg",
+        "name": "diger-026",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 027.jpg.jpeg",
+        "name": "diger-027",
+        "width": 1536,
+        "height": 2048,
+        "widths": [
+          480,
+          960,
+          1536
+        ]
+      },
+      {
+        "source": "diger 028.jpg.jpeg",
+        "name": "diger-028",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 029.jpg.jpeg",
+        "name": "diger-029",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 030.jpg.jpeg",
+        "name": "diger-030",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 032.jpg.jpeg",
+        "name": "diger-032",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 033.jpg.jpeg",
+        "name": "diger-033",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 035.jpg.jpeg",
+        "name": "diger-035",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 036.jpg.jpeg",
+        "name": "diger-036",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "diger 037.jpg.jpeg",
+        "name": "diger-037",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "projects/trabzon": [
+      {
+        "source": "1.jpg.jpeg",
+        "name": "1",
+        "width": 1024,
+        "height": 680,
+        "widths": [
+          480,
+          960,
+          1024
+        ]
+      },
+      {
+        "source": "2.jpg.jpeg",
+        "name": "2",
+        "width": 1024,
+        "height": 680,
+        "widths": [
+          480,
+          960,
+          1024
+        ]
+      },
+      {
+        "source": "3.jpg.jpeg",
+        "name": "3",
+        "width": 1024,
+        "height": 680,
+        "widths": [
+          480,
+          960,
+          1024
+        ]
+      },
+      {
+        "source": "2398412103531.jpg.jpeg",
+        "name": "2398412103531",
+        "width": 650,
+        "height": 432,
+        "widths": [
+          480,
+          650
+        ]
+      },
+      {
+        "source": "3248083103522.jpg.jpeg",
+        "name": "3248083103522",
+        "width": 650,
+        "height": 432,
+        "widths": [
+          480,
+          650
+        ]
+      },
+      {
+        "source": "6921115153537.jpg.jpeg",
+        "name": "6921115153537",
+        "width": 650,
+        "height": 432,
+        "widths": [
+          480,
+          650
+        ]
+      },
+      {
+        "source": "DSCF0496.JPG.jpeg",
+        "name": "dscf0496",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0499.JPG.jpeg",
+        "name": "dscf0499",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0502.JPG.jpeg",
+        "name": "dscf0502",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0503.JPG.jpeg",
+        "name": "dscf0503",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0504.JPG.jpeg",
+        "name": "dscf0504",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0505.JPG.jpeg",
+        "name": "dscf0505",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0495.JPG.jpeg",
+        "name": "img-0495",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0496.JPG.jpeg",
+        "name": "img-0496",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0497.JPG.jpeg",
+        "name": "img-0497",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0517.JPG.jpeg",
+        "name": "img-0517",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0522.JPG.jpeg",
+        "name": "img-0522",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0523.JPG.jpeg",
+        "name": "img-0523",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0524.JPG.jpeg",
+        "name": "img-0524",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0525.JPG.jpeg",
+        "name": "img-0525",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2023-12-27 at 14.52.42_df7adb51.jpg.jpeg",
+        "name": "whatsapp-image-2023-12-27-at-14-52-42-df7adb51",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "gallery/general": [
+      {
+        "source": "1.jpeg",
+        "name": "1",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "5.jpeg",
+        "name": "5",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "2012-07-25-09_32_01.jpg.jpeg",
+        "name": "2012-07-25-09-32-01",
+        "width": 800,
+        "height": 600,
+        "widths": [
+          480,
+          800
+        ]
+      },
+      {
+        "source": "72036_1680063514478_1024238322_1818770_3594758_n.jpg.jpeg",
+        "name": "72036-1680063514478-1024238322-1818770-3594758-n",
+        "width": 720,
+        "height": 540,
+        "widths": [
+          480,
+          720
+        ]
+      },
+      {
+        "source": "123456.jpeg",
+        "name": "123456",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "294775_10150303250988167_702078166_7952643_1264479118_n.jpg.jpeg",
+        "name": "294775-10150303250988167-702078166-7952643-1264479118-n",
+        "width": 720,
+        "height": 480,
+        "widths": [
+          480,
+          720
+        ]
+      },
+      {
+        "source": "297885_10150303244463167_702078166_7952589_2058130501_n.jpg.jpeg",
+        "name": "297885-10150303244463167-702078166-7952589-2058130501-n",
+        "width": 720,
+        "height": 480,
+        "widths": [
+          480,
+          720
+        ]
+      },
+      {
+        "source": "309084_10150303251933167_702078166_7952656_1690113200_n.jpg.jpeg",
+        "name": "309084-10150303251933167-702078166-7952656-1690113200-n",
+        "width": 720,
+        "height": 480,
+        "widths": [
+          480,
+          720
+        ]
+      },
+      {
+        "source": "20160310_083616.jpg.jpeg",
+        "name": "20160310-083616",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSC00774.JPG.jpeg",
+        "name": "dsc00774",
+        "width": 1120,
+        "height": 630,
+        "widths": [
+          480,
+          960,
+          1120
+        ]
+      },
+      {
+        "source": "DSC00775.JPG.jpeg",
+        "name": "dsc00775",
+        "width": 1120,
+        "height": 630,
+        "widths": [
+          480,
+          960,
+          1120
+        ]
+      },
+      {
+        "source": "DSC00779.JPG.jpeg",
+        "name": "dsc00779",
+        "width": 1120,
+        "height": 630,
+        "widths": [
+          480,
+          960,
+          1120
+        ]
+      },
+      {
+        "source": "DSC00861.JPG.jpeg",
+        "name": "dsc00861",
+        "width": 1120,
+        "height": 630,
+        "widths": [
+          480,
+          960,
+          1120
+        ]
+      },
+      {
+        "source": "DSCF0087.JPG.jpeg",
+        "name": "dscf0087",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0090.JPG.jpeg",
+        "name": "dscf0090",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0092.JPG.jpeg",
+        "name": "dscf0092",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0095.JPG.jpeg",
+        "name": "dscf0095",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0099.JPG.jpeg",
+        "name": "dscf0099",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0116.JPG.jpeg",
+        "name": "dscf0116",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0119.JPG.jpeg",
+        "name": "dscf0119",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0120.JPG.jpeg",
+        "name": "dscf0120",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0122.JPG.jpeg",
+        "name": "dscf0122",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0131.JPG.jpeg",
+        "name": "dscf0131",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0133.JPG.jpeg",
+        "name": "dscf0133",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0207.JPG.jpeg",
+        "name": "dscf0207",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0208.JPG.jpeg",
+        "name": "dscf0208",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0469.JPG.jpeg",
+        "name": "dscf0469",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0470.JPG.jpeg",
+        "name": "dscf0470",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0472.JPG.jpeg",
+        "name": "dscf0472",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0475.JPG.jpeg",
+        "name": "dscf0475",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0477.JPG.jpeg",
+        "name": "dscf0477",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0511.JPG.jpeg",
+        "name": "dscf0511",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0512.JPG.jpeg",
+        "name": "dscf0512",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0513.JPG.jpeg",
+        "name": "dscf0513",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0515.JPG.jpeg",
+        "name": "dscf0515",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "DSCF0516.JPG.jpeg",
+        "name": "dscf0516",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0263.JPG.jpeg",
+        "name": "img-0263",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0266.JPG.jpeg",
+        "name": "img-0266",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0277.JPG.jpeg",
+        "name": "img-0277",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0289.JPG.jpeg",
+        "name": "img-0289",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "IMG_0290.JPG.jpeg",
+        "name": "img-0290",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 001.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-001",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 002.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-002",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 003.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-003",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "İZMİR ÜNİVERSİTE-2005 KAPALI SPOR SALONU 005.jpg.jpeg",
+        "name": "izmir-universite-2005-kapali-spor-salonu-005",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "radyal kapak-2.jpg.jpeg",
+        "name": "radyal-kapak-2",
+        "width": 1600,
+        "height": 499,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "Wha123456tsApp Image 2026-10-07 at 19.19.17.jpeg",
+        "name": "wha123456tsapp-image-2026-10-07-at-19-19-17",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "Whats1234App Image 2026-10-07 at 19.19.16.jpeg",
+        "name": "whats1234app-image-2026-10-07-at-19-19-16",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2023-12-27 at 15.31.03_0fbd3ab6.jpg.jpeg",
+        "name": "whatsapp-image-2023-12-27-at-15-31-03-0fbd3ab6",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2026-10-07 at 19.19.08.jpeg",
+        "name": "whatsapp-image-2026-10-07-at-19-19-08",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2026-10-07 at 19.19.082.jpeg",
+        "name": "whatsapp-image-2026-10-07-at-19-19-082",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2026-10-07 at 19.19.908.jpeg",
+        "name": "whatsapp-image-2026-10-07-at-19-19-908",
+        "width": 1600,
+        "height": 1204,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "gallery/muayene-tuzla-niksar-tokat": [
+      {
+        "source": "407.jpg.jpeg",
+        "name": "407",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "408.jpg.jpeg",
+        "name": "408",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "409.jpg.jpeg",
+        "name": "409",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "410.jpg.jpeg",
+        "name": "410",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "411.jpg.jpeg",
+        "name": "411",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "412.jpg.jpeg",
+        "name": "412",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "413.jpg.jpeg",
+        "name": "413",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "414.jpg.jpeg",
+        "name": "414",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "417.jpg.jpeg",
+        "name": "417",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "419.jpg.jpeg",
+        "name": "419",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "421.jpg.jpeg",
+        "name": "421",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "428.jpg.jpeg",
+        "name": "428",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "gallery/spor-salonu-edremit": [
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 001.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-001",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 002.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-002",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 003.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-003",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 006.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-006",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 007.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-007",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 008.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-008",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 010.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-010",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "EDREMİT KAPALI SPOR SALONU 012.jpg.jpeg",
+        "name": "edremit-kapali-spor-salonu-012",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "gallery/spor-salonu-izmir": [],
+    "gallery/spor-salonu-karabuk": [
+      {
+        "source": "20141014_145847.jpg.jpeg",
+        "name": "20141014-145847",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141019_124727.jpg.jpeg",
+        "name": "20141019-124727",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141019_124740.jpg.jpeg",
+        "name": "20141019-124740",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141019_140112.jpg.jpeg",
+        "name": "20141019-140112",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141019_145841.jpg.jpeg",
+        "name": "20141019-145841",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141026_122927.jpg.jpeg",
+        "name": "20141026-122927",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "20141026_162002.jpg.jpeg",
+        "name": "20141026-162002",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2023-12-27 at 15.09.14_fbbe0d34.jpg.jpeg",
+        "name": "whatsapp-image-2023-12-27-at-15-09-14-fbbe0d34",
+        "width": 1328,
+        "height": 747,
+        "widths": [
+          480,
+          960,
+          1328
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2023-12-27 at 15.09.15_6682ce0b.jpg.jpeg",
+        "name": "whatsapp-image-2023-12-27-at-15-09-15-6682ce0b",
+        "width": 1328,
+        "height": 747,
+        "widths": [
+          480,
+          960,
+          1328
+        ]
+      },
+      {
+        "source": "WhatsApp Image 2023-12-27 at 15.09.17_070c42f0.jpg.jpeg",
+        "name": "whatsapp-image-2023-12-27-at-15-09-17-070c42f0",
+        "width": 1328,
+        "height": 747,
+        "widths": [
+          480,
+          960,
+          1328
+        ]
+      }
+    ],
+    "project": [
+      {
+        "source": "akfirat_f_2_evleri.jpeg",
+        "name": "akfirat-f-2-evleri",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "ataturk_havalimani.jpeg",
+        "name": "ataturk-havalimani",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "bafra.jpeg",
+        "name": "bafra",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "galeri.jpeg",
+        "name": "galeri",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "kutahya_dpu.jpeg",
+        "name": "kutahya-dpu",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "masukiye.jpeg",
+        "name": "masukiye",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "oz_treyler.jpeg",
+        "name": "oz-treyler",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "tekirdag.jpeg",
+        "name": "tekirdag",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "tirsan.jpeg",
+        "name": "tirsan",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "trabzon.jpeg",
+        "name": "trabzon",
+        "width": 1024,
+        "height": 680,
+        "widths": [
+          480,
+          960,
+          1024
+        ]
+      }
+    ]
+  }
+}

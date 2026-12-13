@@ -1,0 +1,393 @@
+/* =============================================
+   PROJECT DETAIL — ProjectDetail.css
+   ÖZG ÇELİK YAPI — Proje detay sayfası (/projelerimiz/:slug)
+   Tüm seçiciler pd-* önekiyle başlar.
+   ============================================= */
+
+.pd-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.pd-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+/* ─── 1. ÜST BÖLÜM ─── */
+.pd-hero {
+  position: relative;
+  min-height: var(--first-screen-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--color-primary);
+}
+
+.pd-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pd-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg,
+      rgba(18, 33, 47, 0.94) 0%,
+      rgba(18, 33, 47, 0.82) 48%,
+      rgba(18, 33, 47, 0.5) 100%),
+    linear-gradient(0deg, rgba(18, 33, 47, 0.6) 0%, rgba(18, 33, 47, 0) 40%);
+}
+
+.pd-hero-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 64px 60px;
+}
+
+.pd-hero-logo {
+  display: block;
+  height: 54px;
+  width: auto;
+  margin-bottom: 44px;
+}
+
+.pd-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sora);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+  margin-bottom: 18px;
+}
+
+.pd-hero-eyebrow::before {
+  content: '';
+  width: 36px;
+  height: 2px;
+  margin-right: 6px;
+  background-color: var(--color-accent);
+}
+
+.pd-hero-title {
+  font-family: var(--font-sora);
+  font-size: clamp(2.1rem, 4vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--color-white);
+  max-width: 980px;
+  margin-bottom: 40px;
+  overflow-wrap: break-word;
+}
+
+/* Konum / tonaj / yıl kutuları — Projelerimiz sayfasındaki öne çıkan proje kutularıyla aynı dil */
+.pd-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 44px;
+}
+
+.pd-hero-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 150px;
+  padding: 14px 22px;
+  background-color: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 4px;
+  backdrop-filter: blur(4px);
+}
+
+.pd-hero-meta-label {
+  font-family: var(--font-inter);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.pd-hero-meta-value {
+  font-family: var(--font-sora);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-white);
+  font-variant-numeric: tabular-nums;
+}
+
+.pd-hero-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  border-radius: 4px;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  font-family: var(--font-inter);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(139, 174, 50, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.pd-hero-scroll:hover {
+  background-color: #99be38;
+  transform: translateY(-2px);
+}
+
+/* ─── 2. FOTOĞRAF GALERİSİ ─── */
+.pd-gallery {
+  background-color: var(--color-white);
+  padding: 88px 0 96px;
+  scroll-margin-top: var(--navbar-height);
+}
+
+.pd-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 36px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dde3e6;
+}
+
+.pd-section-title {
+  position: relative;
+  font-family: var(--font-sora);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-primary);
+}
+
+.pd-section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -21px;
+  width: 72px;
+  height: 3px;
+  background-color: var(--color-accent);
+}
+
+.pd-photo-count {
+  flex-shrink: 0;
+  font-family: var(--font-sora);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--color-secondary);
+  background-color: var(--color-neutral);
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+/* ─── 3. SAYFA ALTI GEZİNME ─── */
+.pd-pager {
+  background-color: var(--color-primary);
+  padding: 44px 0;
+}
+
+.pd-pager-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+}
+
+.pd-pager-link {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.pd-pager-link--next {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.pd-pager-arrow {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pd-pager-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pd-pager-label {
+  font-family: var(--font-inter);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-accent);
+}
+
+.pd-pager-name {
+  font-family: var(--font-sora);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-white);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  transition: color 0.2s ease;
+}
+
+.pd-pager-link:hover .pd-pager-arrow {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.pd-pager-link:hover .pd-pager-name {
+  color: #dfe8c6;
+}
+
+.pd-pager-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: var(--color-white);
+  font-family: var(--font-inter);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pd-pager-back:hover {
+  background-color: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-primary);
+}
+
+.pd-hero-scroll:focus-visible,
+.pd-pager-link:focus-visible,
+.pd-pager-back:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+/* ─── 4. RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .pd-pager-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 20px;
+  }
+
+  /* Dön butonu alta, tam genişliğe iner */
+  .pd-pager-back {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .pd-container,
+  .pd-hero-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .pd-hero-container {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .pd-hero-logo {
+    height: 42px;
+    margin-bottom: 32px;
+  }
+
+  .pd-hero-title {
+    margin-bottom: 28px;
+  }
+
+  .pd-hero-meta {
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+
+  .pd-hero-meta-item {
+    min-width: 0;
+    flex: 1 1 130px;
+    padding: 12px 16px;
+  }
+
+  .pd-hero-meta-value {
+    font-size: 1.1rem;
+  }
+
+  .pd-gallery {
+    padding: 56px 0 64px;
+  }
+
+  .pd-section-title {
+    font-size: 1.25rem;
+  }
+
+  .pd-pager-arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  .pd-pager-name {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pd-pager-link {
+    gap: 12px;
+  }
+
+  .pd-pager-name {
+    display: none; /* dar ekranda yalnızca "ÖNCEKİ / SONRAKİ PROJE" yazısı kalır */
+  }
+
+  .pd-pager-label {
+    white-space: nowrap;
+    letter-spacing: 0.06em;
+  }
+}
