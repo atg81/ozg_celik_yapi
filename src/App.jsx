@@ -9,7 +9,7 @@ import References from './pages/References'
 import Contact from './pages/Contact'
 
 function App() {
-  const [activePage, setActivePage] = useState('values')
+  const [activePage, setActivePage] = useState('home')
   const [isModalOpen, setIsModalOpen] = useState(false)
   const teklifBtnRef = useRef(null)
 
