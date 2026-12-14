@@ -1,6 +1,15 @@
 import QuoteRequestForm from '../components/QuoteRequestForm'
 import './Contact.css'
 
+// Fabrikanın gerçek konumu (enlem,boylam). Harita ve bağlantılar bu koordinattan üretilir.
+const FACTORY_COORDS = '40.856028,31.098944'
+const FACTORY_MAP = {
+  // API anahtarı gerektirmeyen Google Maps gömme adresi
+  embedUrl: `https://maps.google.com/maps?q=${FACTORY_COORDS}&z=16&output=embed`,
+  viewUrl: `https://www.google.com/maps?q=${FACTORY_COORDS}`,
+  directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${FACTORY_COORDS}`,
+}
+
 export default function Contact() {
   return (
     <main className="contact-page" aria-label="İletişim ve Teklif Talep Sayfası">
@@ -99,6 +108,52 @@ export default function Contact() {
                   </svg>
                 </span>
                 <span className="contact-map-location-text">Çerkez Taşköprü, Düzce</span>
+              </div>
+
+              {/* Gömülü harita — sabit yükseklikli alan, ilk ekranın altında olduğu için gecikmeli yüklenir */}
+              <div className="contact-map-frame">
+                <iframe
+                  className="contact-map-iframe"
+                  src={FACTORY_MAP.embedUrl}
+                  title="Fabrika konumu haritası – Çerkez Taşköprü, Düzce"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
+
+              <div className="contact-map-actions">
+                <a
+                  href={FACTORY_MAP.viewUrl}
+                  className="contact-map-btn contact-map-btn--outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Google Maps'te aç (yeni sekmede açılır)"
+                >
+                  <span className="contact-map-btn-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                      <path d="M15 3h6v6" />
+                      <path d="M10 14L21 3" />
+                    </svg>
+                  </span>
+                  GOOGLE MAPS'TE AÇ
+                </a>
+                <a
+                  href={FACTORY_MAP.directionsUrl}
+                  className="contact-map-btn contact-map-btn--primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Yol tarifi al (Google Maps yeni sekmede açılır)"
+                >
+                  <span className="contact-map-btn-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M3 11l19-9-9 19-2-8-8-2z" />
+                    </svg>
+                  </span>
+                  YOL TARİFİ AL
+                </a>
               </div>
             </div>
           </div>
