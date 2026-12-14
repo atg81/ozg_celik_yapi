@@ -66,13 +66,13 @@ export default function Contact() {
               <ul className="contact-info-list" aria-label="İletişim Bilgileri">
                 <li className="contact-info-item">
                   <span className="contact-info-label">TELEFON HATTI</span>
-                  <a href="tel:+903124408800" className="contact-info-value contact-info-link">
+                  <a href="tel:+905347788357" className="contact-info-value contact-info-link">
                     +90 (534) 778 83 57 (Pbx)
                   </a>
                 </li>
                 <li className="contact-info-item">
                   <span className="contact-info-label">E-POSTA</span>
-                  <a href="mailto:info@vizyoncelik.com.tr" className="contact-info-value contact-info-link">
+                  <a href="mailto:ozgcelikozgurunal@hotmail.com" className="contact-info-value contact-info-link">
                     ozgcelikozgurunal@hotmail.com
                   </a>
                 </li>
