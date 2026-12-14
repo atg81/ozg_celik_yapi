@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, lazy, Suspense } from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router'
 import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 import QuoteModal from './components/QuoteModal'
 import Home from './pages/Home'
 import Principles from './pages/Principles'
@@ -54,6 +55,7 @@ function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
+      <Footer />
       <QuoteModal
         isOpen={isModalOpen}
         onClose={closeModal}

@@ -1,0 +1,287 @@
+/* =============================================
+   FOOTER — Footer.css
+   ÖZG ÇELİK YAPI — tüm sayfalarda ortak alt bilgi alanı
+   Tüm seçiciler footer-* önekiyle başlar.
+   ============================================= */
+
+.footer {
+  background-color: var(--color-primary);
+  border-top: 2px solid var(--color-accent);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1.1fr 1.35fr;
+  gap: 48px;
+  padding: 72px 0 60px;
+}
+
+.footer-col {
+  min-width: 0;
+}
+
+/* ─── 1. Marka ─── */
+.footer-logo-link {
+  display: inline-block;
+  margin-bottom: 22px;
+}
+
+.footer-logo {
+  display: block;
+  height: 52px;
+  width: auto;
+  max-width: 100%;
+  /* PNG'nin solundaki şeffaf pay (52px yükseklikte ~10px) telafi edilir; logo alttaki metinle hizalanır */
+  margin-left: -10px;
+}
+
+.footer-brand-title {
+  font-family: var(--font-sora);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  margin-bottom: 14px;
+}
+
+.footer-brand-text {
+  font-family: var(--font-inter);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.65);
+  max-width: 380px;
+}
+
+/* ─── Sütun başlıkları: beyaz yazı, yeşil vurgu çizgisi ─── */
+.footer-heading {
+  font-family: var(--font-sora);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-white);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  position: relative;
+}
+
+.footer-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  background-color: var(--color-accent);
+}
+
+.footer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ─── 2. Kurumsal bağlantılar ─── */
+.footer-link {
+  display: inline-block;
+  padding: 2px 0;
+  font-family: var(--font-inter);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--color-accent);
+}
+
+/* ─── 3. Hizmetler: yalnızca bilgilendirme (bağlantı ve hover yok) ─── */
+.footer-services {
+  gap: 13px;
+}
+
+.footer-service {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-inter);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-service::before {
+  content: '';
+  flex-shrink: 0;
+  width: 5px;
+  height: 5px;
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* ─── 4. İletişim ─── */
+.footer-contact {
+  font-style: normal;
+}
+
+.footer-contact-title {
+  font-family: var(--font-sora);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 16px;
+}
+
+.footer-contact-list {
+  gap: 12px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-contact-icon {
+  display: flex;
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: var(--color-accent);
+}
+
+.footer-contact-link,
+.footer-contact-text {
+  font-family: var(--font-inter);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.82);
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-link {
+  display: inline-block;
+  padding: 2px 0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-contact-link:hover {
+  color: var(--color-accent);
+}
+
+.footer-contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0;
+}
+
+.footer-contact-label {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-link:focus-visible,
+.footer-contact-link:focus-visible,
+.footer-logo-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ─── Alt bölüm ─── */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.footer-copyright {
+  font-family: var(--font-inter);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1280px) {
+  .footer-grid {
+    gap: 40px;
+  }
+}
+
+/* Tablet: iki sütun */
+@media (max-width: 1024px) {
+  .footer-container {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px 40px;
+    padding: 60px 0 52px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* Mobil: tek sütun, bağlantılar için daha geniş dokunma alanı */
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 52px 0 44px;
+  }
+
+  .footer-list {
+    gap: 4px;
+  }
+
+  .footer-services {
+    gap: 12px;
+  }
+
+  .footer-contact-list {
+    gap: 6px;
+  }
+
+  .footer-link,
+  .footer-contact-link {
+    padding: 8px 0;
+  }
+
+  .footer-contact-icon {
+    margin-top: 10px;
+  }
+
+  .footer-contact-text {
+    padding: 8px 0;
+  }
+}
