@@ -8,6 +8,8 @@
  *
  * Klasöründe fotoğraf bulunmayan bölüm sayfada gösterilmez;
  * fotoğraflar eklenip `npm run optimize:images` çalıştırıldığında kendiliğinden görünür.
+ *
+ * hiddenPhotos (isteğe bağlı): klasörde duran ama sayfada gösterilmeyen fotoğraflar.
  */
 export const galleryProjects = [
   {
@@ -20,7 +22,13 @@ export const galleryProjects = [
     id: 'karabuk-kapali-spor-salonu',
     name: 'Karabük Kapalı Spor Salonu (2500 Kişilik)',
     tonnage: 280,
-    photoFolder: 'gallery/spor-salonu-karabuk'
+    photoFolder: 'gallery/spor-salonu-karabuk',
+    // Aynı karelerin WhatsApp'tan gelen küçük kopyaları; büyük asılları zaten gösteriliyor
+    hiddenPhotos: [
+      'WhatsApp Image 2023-12-27 at 15.09.14_fbbe0d34.jpg.jpeg', // = 20141019_140112
+      'WhatsApp Image 2023-12-27 at 15.09.15_6682ce0b.jpg.jpeg', // = 20141019_124740
+      'WhatsApp Image 2023-12-27 at 15.09.17_070c42f0.jpg.jpeg'  // = 20141014_145847
+    ]
   },
   {
     id: 'edremit-kapali-spor-salonu',

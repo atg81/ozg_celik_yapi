@@ -5,6 +5,7 @@ import ResponsiveImage from '../components/ResponsiveImage'
 import { allProjects } from '../data/projects'
 import { getPhoto, getPhotos } from '../data/photos'
 import { LOGO, coverSizes } from '../data/images'
+import { useCoverFirst } from '../hooks/useCoverFirst'
 import './ProjectDetail.css'
 
 const pad = (n) => String(n).padStart(2, '0')
@@ -23,6 +24,8 @@ export default function ProjectDetail() {
     () => (project ? getPhotos(project.photoFolder, project.name) : []),
     [project]
   )
+  const cover = project && (getPhoto('project', project.cover) ?? photos[0])
+  const [photosReady, coverProps] = useCoverFirst(cover?.src)
 
   // Bilinmeyen proje adresi → Projelerimiz sayfası
   if (!project) return <Navigate to="/projelerimiz" replace />
@@ -30,7 +33,6 @@ export default function ProjectDetail() {
   const total = allProjects.length
   const prev = allProjects[(index - 1 + total) % total]
   const next = allProjects[(index + 1) % total]
-  const cover = getPhoto('project', project.cover) ?? photos[0]
 
   const scrollToPhotos = (e) => {
     e.preventDefault()
@@ -50,6 +52,7 @@ export default function ProjectDetail() {
             className="pd-hero-bg"
             alt=""
             fetchPriority="high"
+            {...coverProps}
           />
         )}
         <div className="pd-hero-overlay" aria-hidden="true" />
@@ -107,7 +110,7 @@ export default function ProjectDetail() {
             <span className="pd-photo-count">{photos.length} FOTOĞRAF</span>
           </div>
 
-          <PhotoGrid key={project.slug} photos={photos} title={project.name} />
+          <PhotoGrid key={project.slug} photos={photos} title={project.name} ready={photosReady} />
         </div>
       </section>
 

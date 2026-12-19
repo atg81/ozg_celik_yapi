@@ -27,7 +27,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background-image: var(--ref-cover-bg-1600);
+  background-image: var(--ref-cover-bg-960); /* %12 opaklıkta 1600 ile farkı görünmez */
   background-size: cover;
   background-position: center;
   opacity: 0.12;
@@ -439,10 +439,6 @@
 
 /* ─── 6. RESPONSIVE ─── */
 @media (max-width: 1024px) {
-  .references-cover::before {
-    background-image: var(--ref-cover-bg-960);
-  }
-
   .references-cover-container,
   .references-matrix-container,
   .references-featured-container {

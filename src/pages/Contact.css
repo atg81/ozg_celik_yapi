@@ -798,6 +798,11 @@
 }
 
 @media (max-width: 1024px) {
+  /* Yoğun lacivert katmanın altında 960 px'lik kopya yeterlidir */
+  .contact-hero {
+    --contact-hero-photo: var(--contact-hero-photo-960);
+  }
+
   .contact-hero-container {
     padding: 72px var(--page-gutter) 64px;
   }
@@ -930,12 +935,6 @@
 
   .contact-map-actions {
     padding: 20px;
-  }
-}
-
-@media (max-width: 480px) {
-  .contact-hero {
-    --contact-hero-photo: var(--contact-hero-photo-960);
   }
 }
 

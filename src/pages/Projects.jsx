@@ -14,7 +14,11 @@ const PROJECT_AREAS = [
 
 // Görsellerin masaüstündeki genişliği (sayfa 1600px ile sınırlı, kenar boşlukları 60px)
 const FEATURED_SIZES = 'min(calc(57vw - 95px), 810px)' // 4:3 kutuyu dolduran 3:2 fotoğraf kutudan %13 geniştir
-const CARD_SIZES = 'min(calc(33.3vw - 58px), 475px)'
+// 16:10 kutudan daha geniş fotoğraf (ör. 16:9) kutuyu doldurmak için büyütülür
+const cardSizes = ({ width, height }) =>
+  `calc(min(33.3vw - 58px, 475px) * ${Math.max(1, width / height / 1.6).toFixed(3)})`
+// Galeri kartı yanındaki kart kadar uzar (~455px); 4:3 fotoğraf bu yüksekliğe göre büyür
+const GALLERY_CARD_SIZES = 'min(39vw, 610px)'
 
 export default function Projects() {
   return (
@@ -108,7 +112,7 @@ export default function Projects() {
                 <div className="projects-card-image-wrapper">
                   <ResponsiveImage
                     image={project.image}
-                    sizes={CARD_SIZES}
+                    sizes={cardSizes(project.image)}
                     alt={project.name}
                     className="projects-card-image"
                     loading="lazy"
@@ -147,7 +151,7 @@ export default function Projects() {
               <div className="projects-gallery-image-wrapper">
                 <ResponsiveImage
                   image={galleryData.image}
-                  sizes={CARD_SIZES}
+                  sizes={GALLERY_CARD_SIZES}
                   alt={galleryData.title}
                   className="projects-gallery-image"
                   loading="lazy"

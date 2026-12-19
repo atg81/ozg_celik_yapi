@@ -6,6 +6,7 @@ import { galleryData } from '../data/projects'
 import { galleryProjects, generalGallery } from '../data/gallery'
 import { getPhoto, getPhotos } from '../data/photos'
 import { coverSizes } from '../data/images'
+import { useCoverFirst } from '../hooks/useCoverFirst'
 import './Gallery.css'
 
 const pad = (n) => String(n).padStart(2, '0')
@@ -21,12 +22,16 @@ export default function Gallery() {
   const sections = useMemo(
     () =>
       galleryProjects
-        .map((project) => ({ ...project, photos: getPhotos(project.photoFolder, project.name) }))
+        .map((project) => ({
+          ...project,
+          photos: getPhotos(project.photoFolder, project.name, project.hiddenPhotos),
+        }))
         .filter((project) => project.photos.length > 0),
     []
   )
   const generalPhotos = useMemo(() => getPhotos(generalGallery.photoFolder, 'Genel galeri'), [])
   const cover = getPhoto('project', 'galeri.jpeg')
+  const [photosReady, coverProps] = useCoverFirst(cover?.src)
 
   const scrollToSection = (e, id) => {
     e.preventDefault()
@@ -46,6 +51,7 @@ export default function Gallery() {
             className="gallery-hero-bg"
             alt=""
             fetchPriority="high"
+            {...coverProps}
           />
         )}
         <div className="gallery-hero-overlay" aria-hidden="true" />
@@ -114,7 +120,7 @@ export default function Gallery() {
               </div>
             </div>
 
-            <PhotoGrid photos={section.photos} title={section.name} />
+            <PhotoGrid photos={section.photos} title={section.name} ready={photosReady} />
           </div>
         </section>
       ))}
@@ -138,7 +144,7 @@ export default function Gallery() {
               </div>
             </div>
 
-            <PhotoGrid photos={generalPhotos} title="Genel Galeri" />
+            <PhotoGrid photos={generalPhotos} title="Genel Galeri" ready={photosReady} />
           </div>
         </section>
       )}

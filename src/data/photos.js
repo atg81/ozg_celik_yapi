@@ -23,10 +23,11 @@ const urlFor = (folder, name, width) =>
  * Bir klasördeki fotoğrafları döndürür.
  * @param {string} folder  manifest klasör anahtarı, ör. 'projects/trabzon'
  * @param {string} altBase alt metninin başı, ör. proje adı
+ * @param {string[]} [hidden] gösterilmeyecek fotoğrafların orijinal dosya adları (ör. tekrarlar)
  * @returns {{src:string, srcSet:string, variants:object[], width:number, height:number, alt:string}[]}
  */
-export function getPhotos(folder, altBase) {
-  const items = manifest.folders[folder] ?? []
+export function getPhotos(folder, altBase, hidden = []) {
+  const items = (manifest.folders[folder] ?? []).filter((item) => !hidden.includes(item.source))
 
   return items.map((item, index) => {
     const variants = item.widths
