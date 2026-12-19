@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router'
-import logo from '../assets/images/logo/özg_celik_yapi_logo.png'
+import { LOGO } from '../data/images'
 import './Footer.css'
 
 // Ana sayfa kapak yazısı (Hero.jsx ile aynı metin)
@@ -92,7 +92,8 @@ export default function Footer() {
           <div className="footer-col footer-col--brand">
             <Link to="/" className="footer-logo-link" aria-label="ÖZG ÇELİK YAPI Ana Sayfa"
               onClick={(e) => handleLinkClick(e, '/')}>
-              <img src={logo} alt="ÖZG ÇELİK YAPI Logo" className="footer-logo" loading="lazy" />
+              <img loading="lazy" src={LOGO.src} width={LOGO.width} height={LOGO.height}
+                alt="ÖZG ÇELİK YAPI Logo" className="footer-logo" />
             </Link>
             <h2 className="footer-brand-title">ÖZG ÇELİK YAPI</h2>
             <p className="footer-brand-text">{BRAND_TEXT}</p>

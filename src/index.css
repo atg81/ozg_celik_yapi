@@ -12,6 +12,8 @@
   --navbar-height: 85px;
   /* Sayfaların ilk ekran alanı: görünür ekran yüksekliği − navbar */
   --first-screen-height: calc(100vh - var(--navbar-height));
+  /* Sayfa kenar boşluğu: masaüstü 60 · tablet (≤1024) 32 · telefon (≤640) 20 */
+  --page-gutter: 60px;
 
   font-family: var(--font-inter);
   line-height: 1.5;
@@ -31,8 +33,23 @@
   }
 }
 
+@media (max-width: 1024px) {
+  :root {
+    --page-gutter: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --page-gutter: 20px;
+  }
+}
+
 html {
   scroll-behavior: smooth;
+  /* Telefon yan çevrilince tarayıcı yazıları kendiliğinden büyütmesin */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 *, *::before, *::after {

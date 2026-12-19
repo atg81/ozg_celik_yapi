@@ -463,7 +463,12 @@
   .activities-hero-container {
     grid-template-columns: 1fr;
     gap: 40px;
-    padding: 60px 32px 56px;
+    padding: 60px var(--page-gutter) 56px;
+  }
+
+  .activities-services-container,
+  .activities-sectors-container {
+    padding: 0 var(--page-gutter);
   }
 
   .activities-hero-title {
@@ -476,6 +481,7 @@
 
   .activities-services-top {
     gap: 20px;
+    margin-bottom: 20px;
   }
 
   .activities-featured-content {
@@ -488,32 +494,25 @@
   }
 
   .activities-sectors-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
   }
 }
 
-/* Small tablet */
+/* Dikey tablet */
 @media (max-width: 768px) {
-  .activities-hero-container {
-    padding: 48px 24px 44px;
-  }
-
   .activities-hero-title {
-    font-size: 32px;
+    font-size: 34px;
   }
 
-  .activities-hero-desc {
-    font-size: 15px;
-  }
-
-  .activities-services {
+  .activities-services,
+  .activities-sectors {
     padding: 56px 0 64px;
   }
 
-  .activities-services-container,
-  .activities-sectors-container {
-    padding: 0 24px;
+  .activities-services-header,
+  .activities-sectors-header {
+    margin-bottom: 32px;
   }
 
   .activities-services-title,
@@ -521,73 +520,167 @@
     font-size: 22px;
   }
 
-  .activities-services-top {
-    grid-template-columns: 1fr;
+  .activities-service-card {
+    padding: 26px 24px;
+  }
+
+  .activities-service-number {
+    margin-bottom: 14px;
   }
 
   .activities-service-featured {
-    grid-column: auto;
     grid-template-columns: 1fr;
   }
 
-  /* Tek sütunda görsel önceki gibi kendi oranıyla gösterilir */
+  /* Tek sütunda görsel kendi oranıyla, kırpılmadan gösterilir */
+  .activities-featured-image-wrapper {
+    height: auto;
+    min-height: 0;
+  }
+
   .activities-featured-image {
     position: static;
+    height: auto;
   }
 
-  .activities-featured-image-wrapper {
-    min-height: 240px;
-  }
-
-  .activities-services-bottom {
-    grid-template-columns: 1fr 1fr;
-  }
-
+  /* Sektör kartları kompakt: numara ve ad aynı satırda, açıklama altında tam genişlikte */
   .activities-sectors-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-  }
-
-  .activities-sectors {
-    padding: 56px 0 64px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 560px) {
-  .activities-hero-container {
-    padding: 40px 20px 36px;
-  }
-
-  .activities-hero-title {
-    font-size: 28px;
-  }
-
-  .activities-panel-value {
-    font-size: 18px;
-  }
-
-  .activities-services-top {
-    grid-template-columns: 1fr;
-  }
-
-  .activities-services-bottom {
-    grid-template-columns: 1fr;
-  }
-
-  .activities-sectors-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .activities-service-featured {
-    grid-template-columns: 1fr;
-  }
-
-  .activities-featured-image-wrapper {
-    min-height: 200px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .activities-sector-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: start;
+    column-gap: 10px;
+    row-gap: 6px;
+    padding: 16px 18px;
+  }
+
+  /* 25 kart iki sütuna bölünmez: sonuncusu satırı tek başına doldurur */
+  .activities-sector-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .activities-sector-number {
+    margin-bottom: 0;
+    font-size: 12px;
+    line-height: 20px; /* sektör adının ilk satırıyla aynı hizada */
+  }
+
+  .activities-sector-name {
+    margin-bottom: 0;
+    line-height: 20px;
+  }
+
+  .activities-sector-desc {
+    grid-column: 1 / -1;
+    line-height: 1.55;
+  }
+}
+
+/* Telefon */
+@media (max-width: 640px) {
+  .activities-hero-container {
+    gap: 32px;
+    padding: 48px var(--page-gutter) 44px;
+  }
+
+  .activities-hero-tag {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  .activities-hero-tag::after {
+    flex-shrink: 0;
+    width: 28px;
+  }
+
+  .activities-hero-title {
+    font-size: 30px;
+    margin-bottom: 18px;
+  }
+
+  .activities-hero-desc {
+    font-size: 15px;
+  }
+
+  /* Tesis bilgileri yan yana: panel kısalır */
+  .activities-hero-panel {
+    max-width: none;
     padding: 22px 20px;
+    gap: 18px;
+  }
+
+  .activities-panel-title {
+    padding-bottom: 12px;
+  }
+
+  .activities-panel-items {
+    flex-direction: row;
+  }
+
+  .activities-panel-item {
+    flex: 1;
+  }
+
+  .activities-panel-value {
+    font-size: 19px;
+  }
+
+  .activities-services,
+  .activities-sectors {
+    padding: 48px 0 52px;
+  }
+
+  .activities-services-header,
+  .activities-sectors-header {
+    margin-bottom: 24px;
+  }
+
+  .activities-services-title,
+  .activities-sectors-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .activities-services-top,
+  .activities-services-bottom {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .activities-services-top {
+    margin-bottom: 12px;
+  }
+
+  .activities-service-card {
+    padding: 22px 20px;
+  }
+
+  .activities-service-number,
+  .activities-featured-number {
+    margin-bottom: 10px;
+  }
+
+  .activities-service-title,
+  .activities-featured-title {
+    margin-bottom: 8px;
+  }
+
+  .activities-featured-content {
+    padding: 26px 20px;
+  }
+
+  .activities-sectors-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .activities-sector-card {
+    padding: 14px 16px;
   }
 }

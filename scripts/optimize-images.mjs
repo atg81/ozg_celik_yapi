@@ -4,7 +4,7 @@
  * Proje ve galeri fotoğraflarının WebP formatında, farklı genişliklerde
  * optimize edilmiş kopyalarını üretir. ORİJİNAL DOSYALARA DOKUNMAZ.
  *
- * Kaynak  : src/assets/images/{projects/*, gallery/*, project}
+ * Kaynak  : src/assets/images/{projects/*, gallery/*, project, ana_sayfa, faaliyet, ilkeler_degerler, logo}
  * Çıktı   : src/assets/images/optimized/<aynı klasör yolu>/<ad>-<genişlik>.webp
  * Manifest: src/assets/images/optimized/manifest.json
  *           (her klasör için sıralı fotoğraf listesi, genişlik/yükseklik ve varyantlar)
@@ -32,6 +32,11 @@ const sourceFolders = [
   ...listDirs('projects').map((d) => `projects/${d}`),
   ...listDirs('gallery').map((d) => `gallery/${d}`),
   'project', // Projeler sayfasındaki kart kapakları (detay sayfası üst görseli)
+  // Sayfa görselleri ve logolar
+  'ana_sayfa',
+  'faaliyet',
+  'ilkeler_degerler',
+  'logo',
 ]
 
 function listDirs(rel) {

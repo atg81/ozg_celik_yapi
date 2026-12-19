@@ -1,10 +1,9 @@
 import './Principles.css'
+import ResponsiveImage from '../components/ResponsiveImage'
+import { getImage } from '../data/images'
 
-import heroImage from '../assets/images/ilkeler_degerler/üst.jpeg'
-import guvenilirlikImage from '../assets/images/ilkeler_degerler/guvenilirlik.jpeg'
-import insanaSaygiImage from '../assets/images/ilkeler_degerler/insana_saygi.jpeg'
-import sayginlikImage from '../assets/images/ilkeler_degerler/sayginlik.jpeg'
-import kaliteImage from '../assets/images/ilkeler_degerler/kalite.jpeg'
+// WebP kopyalar (orijinaller: images/ilkeler_degerler/)
+const heroImage = getImage('ilkeler_degerler/ust', 1120, 630)
 
 const PRINCIPLES_DATA = [
   {
@@ -12,7 +11,7 @@ const PRINCIPLES_DATA = [
     title: 'GÜVENİLİRLİK',
     description:
       'Projelerimizin her aşamasında verdiğimiz sözlerin arkasında duruyor, iş ortaklarımızla uzun vadeli ve güvene dayalı ilişkiler kuruyoruz. Planlama, üretim ve uygulama süreçlerinde disiplinli çalışma anlayışımızla güvenilir çözümler sunuyoruz.',
-    image: guvenilirlikImage,
+    image: getImage('ilkeler_degerler/guvenilirlik'),
     alt: 'ÖZG ÇELİK YAPI - Güvenilirlik'
   },
   {
@@ -20,7 +19,7 @@ const PRINCIPLES_DATA = [
     title: 'İNSANA SAYGI',
     description:
       'Başarının yalnızca ortaya çıkan yapıyla değil, o yapıyı hayata geçiren insanlarla mümkün olduğuna inanıyoruz. Çalışanlarımızın, iş ortaklarımızın ve müşterilerimizin değerini gözeten bir çalışma kültürünü benimsiyoruz.',
-    image: insanaSaygiImage,
+    image: getImage('ilkeler_degerler/insana-saygi'),
     alt: 'ÖZG ÇELİK YAPI - İnsana Saygı'
   },
   {
@@ -28,7 +27,7 @@ const PRINCIPLES_DATA = [
     title: 'SAYGINLIK',
     description:
       'Yıllar içinde oluşturduğumuz kurumsal saygınlığı her projemizde korumayı temel sorumluluklarımızdan biri olarak görüyoruz. İşimize gösterdiğimiz özen, profesyonel yaklaşımımız ve müşterilerimizle kurduğumuz ilişkiler bu anlayışın temelini oluşturuyor.',
-    image: sayginlikImage,
+    image: getImage('ilkeler_degerler/sayginlik'),
     alt: 'ÖZG ÇELİK YAPI - Saygınlık'
   },
   {
@@ -36,7 +35,7 @@ const PRINCIPLES_DATA = [
     title: 'ÜSTÜN KALİTE',
     description:
       'Gerçekleştirdiğimiz her işte yüksek kalite standartlarını hedefliyor, üretimden montaja kadar tüm süreçlerde teknik gerekliliklere ve işçilik kalitesine önem veriyoruz. Amacımız yalnızca bir yapı üretmek değil, uzun yıllar güvenle hizmet edecek çözümler ortaya koymaktır.',
-    image: kaliteImage,
+    image: getImage('ilkeler_degerler/kalite'),
     alt: 'ÖZG ÇELİK YAPI - Üstün Kalite'
   }
 ]
@@ -60,10 +59,12 @@ export default function Principles() {
 
           {/* Sınırlı ve Ortalanmış Çelik Yapı Görseli */}
           <div className="principles-hero-image-wrapper">
-            <img
-              src={heroImage}
+            <ResponsiveImage
+              image={heroImage}
+              sizes="min(calc(100vw - 120px), 1480px)"
               alt="ÖZG ÇELİK YAPI Çelik Yapı Mühendisliği"
               className="principles-hero-image"
+              fetchPriority="high"
             />
           </div>
         </div>
@@ -88,10 +89,12 @@ export default function Principles() {
                 </div>
 
                 <div className="principle-image-wrapper">
-                  <img
-                    src={item.image}
+                  <ResponsiveImage
+                    image={item.image}
+                    sizes="560px"
                     alt={item.alt}
                     className="principle-image"
+                    loading="lazy"
                   />
                 </div>
               </article>

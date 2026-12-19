@@ -3,9 +3,7 @@
 //  ÖZG ÇELİK YAPI — Referanslarımız sayfası
 // =============================================
 
-import trabzonImg from '../assets/images/project/trabzon.jpeg'
-import akfiratImg from '../assets/images/project/akfirat_f_2_evleri.jpeg'
-import havalimaniImg from '../assets/images/project/ataturk_havalimani.jpeg'
+import { getImage } from './images'
 
 // ─── PROJE REFERANS MATRİSİ ───────────────────────────────────────────────────
 export const referenceMatrix = [
@@ -75,7 +73,7 @@ export const featuredReferences = [
     tonnage: '960 TON',
     year: 2010,
     showYear: true, // Yapım yılı yalnızca doğrulanmış projelerde gösterilir
-    image: trabzonImg,
+    image: getImage('project/trabzon', 1024, 680),
   },
   {
     id: 'akfirat-f2-evleri',
@@ -83,7 +81,7 @@ export const featuredReferences = [
     location: 'Tuzla / İstanbul',
     tonnage: '1.620 TON',
     year: 1900,
-    image: akfiratImg,
+    image: getImage('project/akfirat-f-2-evleri'),
   },
   {
     id: 'ataturk-havalimani-hangar',
@@ -91,6 +89,6 @@ export const featuredReferences = [
     location: 'Yeşilköy / İstanbul',
     tonnage: '220 TON',
     year: 1900,
-    image: havalimaniImg,
+    image: getImage('project/ataturk-havalimani'),
   },
 ]

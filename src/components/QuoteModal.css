@@ -259,6 +259,25 @@
 }
 
 /* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .quote-modal-dialog {
+    overscroll-behavior: contain; /* form sonuna gelince arkadaki sayfa kaymaz */
+  }
+
+  .quote-modal-close-btn {
+    width: 44px;
+    height: 44px;
+    margin-right: -6px;
+  }
+
+  /* 16px altındaki alanlara dokununca iPhone sayfayı kendiliğinden yakınlaştırır */
+  .quote-modal-body .qrf-input,
+  .quote-modal-body .qrf-select,
+  .quote-modal-body .qrf-textarea {
+    font-size: 1rem;
+  }
+}
+
 @media (max-width: 640px) {
   .quote-modal-overlay {
     align-items: flex-end;
@@ -289,6 +308,16 @@
 
   .quote-modal-body {
     padding: 22px 20px 28px;
+  }
+
+  /* Örnek yazılar dar alanda kesilmesin (alanın yazı boyutu 16px kalır) */
+  .quote-modal-body .qrf-input::placeholder,
+  .quote-modal-body .qrf-textarea::placeholder {
+    font-size: 0.9rem;
+  }
+
+  .quote-modal-body .qrf-submit-btn {
+    text-wrap: balance;
   }
 }
 

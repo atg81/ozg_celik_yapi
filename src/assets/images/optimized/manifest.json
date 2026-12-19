@@ -2247,6 +2247,124 @@
           1024
         ]
       }
+    ],
+    "ana_sayfa": [
+      {
+        "source": "orta.jpeg",
+        "name": "orta",
+        "width": 1600,
+        "height": 900,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "son.jpeg",
+        "name": "son",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "faaliyet": [
+      {
+        "source": "faaliyet.jpeg",
+        "name": "faaliyet",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
+    ],
+    "ilkeler_degerler": [
+      {
+        "source": "guvenilirlik.jpeg",
+        "name": "guvenilirlik",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "insana_saygi.jpeg",
+        "name": "insana-saygi",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "kalite.jpeg",
+        "name": "kalite",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "sayginlik.jpeg",
+        "name": "sayginlik",
+        "width": 1600,
+        "height": 1200,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "üst.jpeg",
+        "name": "ust",
+        "width": 1120,
+        "height": 630,
+        "widths": [
+          480,
+          960,
+          1120
+        ]
+      }
+    ],
+    "logo": [
+      {
+        "source": "özg_celik_yapi_logo_kapali.png",
+        "name": "ozg-celik-yapi-logo-kapali",
+        "width": 1600,
+        "height": 533,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      },
+      {
+        "source": "özg_celik_yapi_logo.png",
+        "name": "ozg-celik-yapi-logo",
+        "width": 1600,
+        "height": 533,
+        "widths": [
+          480,
+          960,
+          1600
+        ]
+      }
     ]
   }
 }

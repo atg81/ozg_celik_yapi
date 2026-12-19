@@ -530,51 +530,156 @@
 
 /* ─── 6. RESPONSIVE ─── */
 @media (max-width: 1024px) {
-  .projects-featured-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-
-  .projects-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+  .projects-header-container,
+  .projects-featured-container,
+  .projects-reference-container {
+    padding: 0 var(--page-gutter);
   }
 
   .projects-page-title {
     font-size: 2.25rem;
   }
 
-  /* Beş sütun yalnızca masaüstünde; dar ekranda başlıklar taşmasın */
+  .projects-featured-grid {
+    gap: 32px;
+  }
+
+  .projects-featured-name {
+    font-size: 1.5rem;
+  }
+
+  .projects-grid {
+    gap: 20px;
+  }
+
+  /* Beş alan kartı yan yana kalır, iç boşluklar daralır */
   .projects-areas-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .projects-area-card {
+    min-height: 148px;
+    padding: 22px 16px;
+  }
+
+  .projects-area-title {
+    font-size: 1rem;
+    letter-spacing: 0;
+  }
+
+  /* Dokunma alanı en az 44px; eksi boşluk sayesinde yazının yeri ve görünümü değişmez */
+  .projects-card-link,
+  .projects-gallery-link {
+    align-self: flex-start;
+    min-height: 44px;
+    margin-top: -14px;
+    margin-bottom: -14px;
+    padding-right: 12px;
+  }
+
+  .projects-gallery-link {
+    margin-top: -6px;
+  }
+
+  .projects-featured-btn {
+    min-height: 48px;
+  }
+}
+
+/* Tablet: alan kartları 3 + 2, satırın tamamını doldurur */
+@media (max-width: 860px) {
+  .projects-areas-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .projects-area-card {
+    grid-column: span 2;
+    min-height: 136px;
+  }
+
+  .projects-area-card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-featured-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Tek sütunda fotoğraf kendi oranında, kırpılmadan gösterilir */
+  .projects-featured-image-wrapper {
+    aspect-ratio: 3 / 2;
+  }
+
+  /* İki sütun; dokuzuncu kutu (galeri) son satırı tek başına doldurur */
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects-gallery-card {
+    grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 640px) {
   .projects-header-section {
-    padding: 56px 0 40px;
+    padding: 48px 0 40px;
   }
 
   .projects-page-title {
-    font-size: 1.75rem;
+    font-size: 1.85rem;
+    margin-bottom: 16px;
   }
 
   .projects-page-description {
     font-size: 0.95rem;
+    line-height: 1.7;
   }
 
-  /* Dar ekranda kart başlıkları taşmasın */
+  .projects-areas-heading {
+    margin-top: 32px;
+    margin-bottom: 14px;
+  }
+
+  /* Alan kartları: numara ve başlık aynı satırda, alt alta kompakt liste */
   .projects-areas-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
   }
 
-  .projects-area-card {
-    min-height: 0;
-    padding: 20px 24px;
+  .projects-area-card,
+  .projects-area-card:nth-child(n + 4) {
+    grid-column: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    min-height: 56px;
+    padding: 12px 18px;
+  }
+
+  .projects-area-number {
+    flex-shrink: 0;
+    gap: 10px;
+    width: 62px; /* rakam genişlikleri farklı olsa da çizgiler ve başlıklar aynı hizada başlar */
+    margin-bottom: 0;
+  }
+
+  .projects-area-number::after {
+    width: 24px;
+    margin-left: auto;
   }
 
   .projects-featured-section {
-    padding: 56px 0;
+    padding: 52px 0;
+  }
+
+  .projects-featured-label {
+    margin-bottom: 24px;
+  }
+
+  .projects-featured-grid {
+    gap: 24px;
   }
 
   .projects-featured-name {
@@ -582,21 +687,57 @@
   }
 
   .projects-featured-meta {
-    flex-direction: column;
     gap: 12px;
   }
 
-  .projects-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+  .projects-featured-meta-item {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+  }
+
+  .projects-featured-btn {
+    align-self: stretch;
+    justify-content: center;
   }
 
   .projects-reference-section {
-    padding: 56px 0 64px;
+    padding: 52px 0 60px;
   }
 
   .projects-reference-title {
     font-size: 1.35rem;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
+  }
+
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects-gallery-image-wrapper {
+    min-height: 280px;
+  }
+}
+
+/* Dokunmatik ekranda "üzerine gelme" görünümü dokunduktan sonra takılı kalmasın */
+@media (hover: none) {
+  .projects-area-card:hover {
+    background-color: var(--color-white);
+    border-color: rgba(18, 33, 47, 0.08);
+  }
+
+  .projects-area-card:hover .projects-area-number {
+    color: var(--color-secondary);
+  }
+
+  .projects-area-card:hover .projects-area-title {
+    color: var(--color-primary);
+  }
+
+  .projects-card:hover,
+  .projects-gallery-card:hover,
+  .projects-card:hover .projects-card-image,
+  .projects-gallery-card:hover .projects-gallery-image {
+    transform: none;
   }
 }

@@ -1,8 +1,6 @@
 import QuoteRequestForm from '../components/QuoteRequestForm'
-// Kapak fotoğrafı: galerideki 5.jpeg'in `npm run optimize:images` ile üretilmiş WebP kopyaları
-import heroImg480 from '../assets/images/optimized/gallery/general/5-480.webp'
-import heroImg960 from '../assets/images/optimized/gallery/general/5-960.webp'
-import heroImg1600 from '../assets/images/optimized/gallery/general/5-1600.webp'
+import ResponsiveImage from '../components/ResponsiveImage'
+import { coverSizes, getImage } from '../data/images'
 import './Contact.css'
 
 // Fabrikanın gerçek konumu (enlem,boylam). Harita ve bağlantılar bu koordinattan üretilir.
@@ -14,15 +12,8 @@ const FACTORY_MAP = {
   directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${FACTORY_COORDS}`,
 }
 
-const HERO_PHOTO = {
-  src: heroImg960,
-  srcSet: `${heroImg480} 480w, ${heroImg960} 960w, ${heroImg1600} 1600w`,
-  width: 1600,
-  height: 1204,
-}
-// Kapak "object-fit: cover" ile dolar; dikey ekranlarda gereken genişlik ekran genişliğinden fazladır.
-// 85px = index.css'teki --navbar-height (sizes içinde CSS değişkeni kullanılamaz).
-const HERO_SIZES = `max(100vw, calc((100vh - 85px) * ${(HERO_PHOTO.width / HERO_PHOTO.height).toFixed(4)}))`
+// Kapak fotoğrafı: galerideki 5.jpeg'in WebP kopyaları
+const HERO_PHOTO = getImage('gallery/general/5', 1600, 1204)
 
 const FORM_SECTION_ID = 'iletisim-formu'
 
@@ -46,7 +37,8 @@ const CONTACT_CARDS = [
   },
   {
     title: 'E-POSTA',
-    value: 'ozgcelikozgurunal@hotmail.com',
+    // <wbr>: adres çok dar ekranda sığmazsa yalnızca @ işaretinden önce bölünür
+    value: <>ozgcelikozgurunal<wbr />@hotmail.com</>,
     href: 'mailto:ozgcelikozgurunal@hotmail.com',
     icon: (
       <>
@@ -84,16 +76,14 @@ export default function Contact() {
 
       {/* ─── 1. FOTOĞRAFLI ÜST ALAN ─── */}
       <section className="contact-hero" aria-labelledby="contact-hero-heading">
-        <img
+        <ResponsiveImage
+          image={HERO_PHOTO}
+          sizes={coverSizes(HERO_PHOTO)}
+          phone={960}
+          tablet={1600}
           className="contact-hero-bg"
-          src={HERO_PHOTO.src}
-          srcSet={HERO_PHOTO.srcSet}
-          sizes={HERO_SIZES}
-          width={HERO_PHOTO.width}
-          height={HERO_PHOTO.height}
           alt=""
           fetchPriority="high"
-          decoding="async"
         />
         <div className="contact-hero-overlay" aria-hidden="true" />
 

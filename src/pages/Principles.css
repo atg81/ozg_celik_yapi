@@ -208,59 +208,118 @@
 }
 
 /* ─── RESPONSIVE ─── */
+/* Küçük laptop ve tablet: masaüstündeki iki sütun korunur, fotoğraflar kendi oranında (4:3) */
 @media (max-width: 1024px) {
-  .principles-hero-container,
+  .principles-hero-container {
+    padding: 0 var(--page-gutter);
+  }
+
   .principles-container {
-    padding-left: 32px;
-    padding-right: 32px;
+    padding: 56px var(--page-gutter) 0;
   }
 
   .principle-row {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+    gap: 40px;
+    padding: 48px 0;
   }
 
   .principle-image-wrapper {
-    height: 280px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .principle-header {
+    gap: 18px;
+  }
+
+  .principle-title {
+    font-size: 24px;
+  }
+
+  .principle-number {
+    font-size: 36px;
+  }
+
+  .principle-description {
+    padding-left: 0;
+  }
+}
+
+/* Dikey tablet ve telefon: üst görsel kalan boşluğu doldurmak yerine kendi oranında (16:9) */
+@media (max-width: 768px), (max-width: 1024px) and (orientation: portrait) {
+  .principles-hero-container {
+    justify-content: center;
+  }
+
+  .principles-hero-image-wrapper {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 768px) {
+  .principles-title {
+    font-size: 38px;
+  }
+
+  .principle-row {
+    gap: 32px;
   }
 }
 
 @media (max-width: 640px) {
-  .principles-hero-container,
-  .principles-container {
-    padding-left: 20px;
-    padding-right: 20px;
+  .principles-page {
+    padding-bottom: 64px;
+  }
+
+  .principles-hero-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .principles-header {
+    margin-bottom: 28px;
   }
 
   .principles-title {
-    font-size: 32px;
+    font-size: clamp(27px, 8.4vw, 34px);
+    margin-bottom: 14px;
   }
 
   .principles-intro {
     font-size: 16px;
   }
 
-  .principles-hero-image-wrapper {
-    min-height: 280px;
+  .principles-container {
+    padding-top: 48px;
+  }
+
+  .principles-section-title {
+    font-size: 18px;
+  }
+
+  .principle-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding: 36px 0;
   }
 
   .principle-header {
-    gap: 16px;
+    gap: 14px;
+    margin-bottom: 12px;
   }
 
   .principle-number {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .principle-title {
-    font-size: 22px;
+    font-size: 21px;
   }
 
   .principle-description {
-    padding-left: 48px;
-  }
-
-  .principle-image-wrapper {
-    height: 220px;
+    line-height: 1.7;
   }
 }

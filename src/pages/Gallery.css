@@ -238,20 +238,43 @@
 
 /* ─── 3. RESPONSIVE ─── */
 @media (max-width: 1024px) {
+  .gallery-container {
+    padding: 0 var(--page-gutter);
+  }
+
+  .gallery-hero-container {
+    padding: 64px var(--page-gutter);
+  }
+
+  .gallery-section {
+    padding: 72px 0 80px;
+  }
+
   .gallery-section-head {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
   }
+
+  /* Dokunma alanı en az 44px; eksi boşluk yazının yerini korur */
+  .gallery-hero-back {
+    min-height: 44px;
+    margin-top: -12px;
+    margin-bottom: 16px;
+    padding-right: 12px;
+  }
+
+  .gallery-hero-chip {
+    min-height: 44px;
+  }
+
+  .gallery-section-tonnage-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+  }
 }
 
 @media (max-width: 768px) {
-  .gallery-container,
-  .gallery-hero-container {
-    padding-left: 24px;
-    padding-right: 24px;
-  }
-
   .gallery-hero-container {
     padding-top: 48px;
     padding-bottom: 48px;
@@ -260,6 +283,10 @@
   .gallery-hero-subtitle {
     font-size: 0.8rem;
     margin-bottom: 32px;
+  }
+
+  .gallery-hero-nav {
+    gap: 10px;
   }
 
   .gallery-hero-chip {
@@ -281,5 +308,21 @@
 
   .gallery-section-tags {
     flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .gallery-section {
+    padding: 48px 0 52px;
+  }
+
+  .gallery-section-head {
+    gap: 14px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+  }
+
+  .gallery-hero-subtitle {
+    letter-spacing: 0.12em;
   }
 }

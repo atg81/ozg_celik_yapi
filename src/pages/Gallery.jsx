@@ -1,21 +1,16 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
 import PhotoGrid from '../components/PhotoGrid'
+import ResponsiveImage from '../components/ResponsiveImage'
 import { galleryData } from '../data/projects'
 import { galleryProjects, generalGallery } from '../data/gallery'
 import { getPhoto, getPhotos } from '../data/photos'
+import { coverSizes } from '../data/images'
 import './Gallery.css'
 
 const pad = (n) => String(n).padStart(2, '0')
 const formatTonnage = (t) => `${t.toLocaleString('tr-TR')} TON`
 const GENERAL_TITLE = 'GENEL GALERİ'
-
-// Kapak, ilk ekranı (ekran yüksekliği − navbar) "object-fit: cover" ile doldurur.
-// Dikey ekranlarda görsel yüksekliğe göre büyütüldüğü için gereken genişlik
-// ekran genişliğinden fazladır: max(ekran genişliği, alan yüksekliği × görsel oranı).
-// 85px = index.css'teki --navbar-height (sizes içinde CSS değişkeni kullanılamaz).
-const coverSizes = (photo) =>
-  `max(100vw, calc((100vh - 85px) * ${(photo.width / photo.height).toFixed(4)}))`
 
 /**
  * Galerimiz sayfası — /galerimiz
@@ -43,16 +38,14 @@ export default function Gallery() {
       {/* ─── 1. ÜST BÖLÜM ─── */}
       <section className="gallery-hero">
         {cover && (
-          <img
-            className="gallery-hero-bg"
-            src={cover.src}
-            srcSet={cover.srcSet}
+          <ResponsiveImage
+            image={cover}
             sizes={coverSizes(cover)}
-            width={cover.width}
-            height={cover.height}
+            phone={960}
+            tablet={1600}
+            className="gallery-hero-bg"
             alt=""
             fetchPriority="high"
-            decoding="async"
           />
         )}
         <div className="gallery-hero-overlay" aria-hidden="true" />

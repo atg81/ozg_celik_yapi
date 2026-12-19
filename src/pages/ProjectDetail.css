@@ -311,6 +311,18 @@
 
 /* ─── 4. RESPONSIVE ─── */
 @media (max-width: 1024px) {
+  .pd-container {
+    padding: 0 var(--page-gutter);
+  }
+
+  .pd-hero-container {
+    padding: 64px var(--page-gutter);
+  }
+
+  .pd-gallery {
+    padding: 72px 0 80px;
+  }
+
   .pd-pager-inner {
     grid-template-columns: 1fr 1fr;
     gap: 24px 20px;
@@ -324,12 +336,6 @@
 }
 
 @media (max-width: 768px) {
-  .pd-container,
-  .pd-hero-container {
-    padding-left: 24px;
-    padding-right: 24px;
-  }
-
   .pd-hero-container {
     padding-top: 48px;
     padding-bottom: 48px;
@@ -378,6 +384,37 @@
 }
 
 @media (max-width: 480px) {
+  .pd-hero-logo {
+    margin-left: -8px; /* PNG'nin solundaki şeffaf pay telafi edilir */
+  }
+
+  .pd-hero-title {
+    font-size: clamp(1.65rem, 7.8vw, 2.1rem);
+  }
+
+  .pd-hero-scroll {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Fotoğraf sayısı sığmadığında başlığın altına iner; yeşil vurgu ayırıcı çizginin üstünde kalır */
+  .pd-section-head {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+  }
+
+  .pd-section-title {
+    position: static;
+    font-size: 1.15rem;
+  }
+
+  .pd-section-title::after {
+    bottom: -2px;
+  }
+
   .pd-pager-link {
     gap: 12px;
   }
@@ -389,5 +426,17 @@
   .pd-pager-label {
     white-space: nowrap;
     letter-spacing: 0.06em;
+  }
+}
+
+@media (max-width: 360px) {
+  .pd-pager-link {
+    gap: 8px;
+  }
+
+  /* "SONRAKİ / PROJE" iki satıra iner, kesilmez */
+  .pd-pager-label {
+    white-space: normal;
+    line-height: 1.35;
   }
 }

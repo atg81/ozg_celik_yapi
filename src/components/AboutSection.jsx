@@ -1,7 +1,11 @@
-import logoImg from '../assets/images/logo/özg_celik_yapi_logo_kapali.png'
-import ortaImg from '../assets/images/ana_sayfa/orta.jpeg'
-import sonImg from '../assets/images/ana_sayfa/son.jpeg'
+import ResponsiveImage from './ResponsiveImage'
+import { getImage } from '../data/images'
 import './AboutSection.css'
+
+// WebP kopyalar (orijinaller: images/logo/ ve images/ana_sayfa/)
+const logoImg = getImage('logo/ozg-celik-yapi-logo-kapali', 1600, 533)
+const ortaImg = getImage('ana_sayfa/orta', 1600, 900)
+const sonImg = getImage('ana_sayfa/son')
 
 export default function AboutSection() {
   return (
@@ -29,10 +33,12 @@ export default function AboutSection() {
             </div>
 
             <div className="about-visual-content logo-visual">
-              <img
-                src={logoImg}
+              <ResponsiveImage
+                image={logoImg}
+                sizes="480px"
                 alt="ÖZG ÇELİK YAPI Logo"
                 className="about-logo-img"
+                loading="lazy"
               />
             </div>
           </div>
@@ -45,10 +51,12 @@ export default function AboutSection() {
           <div className="about-grid image-left">
             <div className="about-visual-content image-visual">
               <div className="image-wrapper">
-                <img
-                  src={ortaImg}
+                <ResponsiveImage
+                  image={ortaImg}
+                  sizes="750px"
                   alt="ÖZG ÇELİK YAPI Üretim ve Proje Saha Çalışması"
                   className="about-feature-img"
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -104,10 +112,12 @@ export default function AboutSection() {
 
             <div className="about-visual-content image-visual">
               <div className="image-wrapper">
-                <img
-                  src={sonImg}
+                <ResponsiveImage
+                  image={sonImg}
+                  sizes="560px"
                   alt="ÖZG ÇELİK YAPI İnsana Değer Veren Yapı Anlayışı"
                   className="about-feature-img"
+                  loading="lazy"
                 />
               </div>
             </div>

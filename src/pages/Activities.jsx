@@ -1,5 +1,6 @@
 import './Activities.css'
-import faaliyetImage from '../assets/images/faaliyet/faaliyet.jpeg'
+import ResponsiveImage from '../components/ResponsiveImage'
+import { getImage } from '../data/images'
 
 /* ─── HİZMET VERİLERİ ─── */
 const SERVICES_TOP = [
@@ -23,7 +24,7 @@ const SERVICE_FEATURED = {
   description:
     'Çelik konstrüksiyon elemanlarının kesim, kaynak, delme ve yüzey işlemlerini kendi üretim tesisimizde gerçekleştiriyoruz. Proje gereksinimlerine uygun imalat süreçleri yürütüyoruz.',
   tags: ['Kesim & Kaynak', 'Kumlama', 'Boyama', 'Kalite Kontrol'],
-  image: faaliyetImage,
+  image: getImage('faaliyet/faaliyet'),
 }
 
 const SERVICES_BOTTOM = [
@@ -244,10 +245,12 @@ export default function Activities() {
                 </div>
               </div>
               <div className="activities-featured-image-wrapper">
-                <img
-                  src={SERVICE_FEATURED.image}
+                <ResponsiveImage
+                  image={SERVICE_FEATURED.image}
+                  sizes="min(57vw, 840px)"
                   alt="ÖZG ÇELİK YAPI İmalat Tesisi"
                   className="activities-featured-image"
+                  loading="lazy"
                 />
               </div>
             </article>

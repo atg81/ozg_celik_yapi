@@ -1,14 +1,5 @@
-// Proje görselleri — Vite statik import
-import trabzonImg from '../assets/images/project/trabzon.jpeg'
-import akfiratImg from '../assets/images/project/akfirat_f_2_evleri.jpeg'
-import ataturkImg from '../assets/images/project/ataturk_havalimani.jpeg'
-import tirsanImg from '../assets/images/project/tirsan.jpeg'
-import ozTreylerImg from '../assets/images/project/oz_treyler.jpeg'
-import kutahyaImg from '../assets/images/project/kutahya_dpu.jpeg'
-import masukiyeImg from '../assets/images/project/masukiye.jpeg'
-import tekirdagImg from '../assets/images/project/tekirdag.jpeg'
-import bafraImg from '../assets/images/project/bafra.jpeg'
-import galeriImg from '../assets/images/project/galeri.jpeg'
+// Proje kapakları — WebP kopyalar (orijinaller: src/assets/images/project/)
+import { getImage } from './images'
 
 /**
  * Proje alanları:
@@ -29,7 +20,7 @@ export const featuredProject = {
   year: 2010,
   showYear: true, // Yapım yılı yalnızca doğrulanmış projelerde gösterilir
   tonnage: 960,
-  image: trabzonImg,
+  image: getImage('project/trabzon', 1024, 680),
   description:
     'Trabzon\'un Ortahisar ilçesinde gerçekleştirilen Mehmet Akif Ersoy Yüzme Havuzu projesi, ÖZG ÇELİK YAPI\'nın yapısal çelik alanındaki tecrübesini yansıtan uygulamalarından biridir. Projede toplam 960 ton çelik konstrüksiyon çalışması gerçekleştirilmiştir.',
   verifiedLocation: 'Trabzon',
@@ -49,7 +40,7 @@ export const referenceProjects = [
     location: 'Tuzla / İstanbul',
     year: 1900,
     tonnage: 1620,
-    image: akfiratImg,
+    image: getImage('project/akfirat-f-2-evleri'),
     verifiedLocation: 'Akfırat / Tuzla',
     slug: 'f2-evleri-akfirat-tuzla',
     photoFolder: 'projects/f2-evleri',
@@ -62,7 +53,7 @@ export const referenceProjects = [
     location: 'Yeşilköy / İstanbul',
     year: 1900,
     tonnage: 220,
-    image: ataturkImg,
+    image: getImage('project/ataturk-havalimani'),
     verifiedLocation: 'Yeşilköy / İstanbul',
     slug: 'ataturk-havalimani-ucak-bakim-hangari',
     photoFolder: 'projects/ataturk-havalimani',
@@ -75,7 +66,7 @@ export const referenceProjects = [
     location: 'Adapazarı / Sakarya',
     year: 1900,
     tonnage: 220,
-    image: tirsanImg,
+    image: getImage('project/tirsan'),
     verifiedLocation: null,
     slug: 'tirsan-treyler-fabrika-binasi',
     photoFolder: 'projects/tirsan',
@@ -88,7 +79,7 @@ export const referenceProjects = [
     location: 'Gebze / Kocaeli',
     year: 1900,
     tonnage: 250,
-    image: ozTreylerImg,
+    image: getImage('project/oz-treyler'),
     verifiedLocation: null,
     slug: 'oz-treyler-fabrika-binasi',
     photoFolder: 'projects/oz-treyler',
@@ -101,7 +92,7 @@ export const referenceProjects = [
     location: 'Merkez / Kütahya',
     year: 1900,
     tonnage: 340,
-    image: kutahyaImg,
+    image: getImage('project/kutahya-dpu'),
     verifiedLocation: null,
     slug: 'dumlupinar-universitesi-olimpik-yuzme-havuzu',
     photoFolder: 'projects/dumlupinar-havuz',
@@ -114,7 +105,7 @@ export const referenceProjects = [
     location: 'Maşukiye / İzmit',
     year: 1900,
     tonnage: 130,
-    image: masukiyeImg,
+    image: getImage('project/masukiye'),
     verifiedLocation: null,
     slug: 'soguk-hava-deposu',
     photoFolder: 'projects/soguk-hava-deposu',
@@ -127,7 +118,7 @@ export const referenceProjects = [
     location: 'Süleymanpaşa / Tekirdağ',
     year: 1900,
     tonnage: 350,
-    image: tekirdagImg,
+    image: getImage('project/tekirdag'),
     verifiedLocation: 'Tekirdağ',
     slug: 'tekirdag-yari-olimpik-yuzme-havuzu',
     photoFolder: 'projects/tekirdag-havuz',
@@ -140,7 +131,7 @@ export const referenceProjects = [
     location: 'Bafra / Samsun',
     year: 1900,
     tonnage: 280,
-    image: bafraImg,
+    image: getImage('project/bafra', 1600, 900),
     verifiedLocation: 'Samsun',
     slug: 'samsun-yari-olimpik-yuzme-havuzu',
     photoFolder: 'projects/samsun-havuz',
@@ -153,7 +144,7 @@ export const referenceProjects = [
  * Galeri verisi
  */
 export const galleryData = {
-  image: galeriImg,
+  image: getImage('project/galeri'),
   title: 'GALERİ',
   subtitle: 'TÜM İŞLERİMİZİ KEŞFEDİN',
   galleryPath: '/galerimiz'

@@ -7,6 +7,7 @@
  * orijinali daha dar olan fotoğraflarda en büyük kopya orijinal genişliktedir.
  */
 import manifest from '../assets/images/optimized/manifest.json'
+import { toImage } from './images'
 
 // Bütün WebP dosyalarının derlenmiş URL'leri (yalnızca adres; dosyalar ihtiyaç anında yüklenir)
 const urls = import.meta.glob('../assets/images/optimized/**/*.webp', {
@@ -22,7 +23,7 @@ const urlFor = (folder, name, width) =>
  * Bir klasördeki fotoğrafları döndürür.
  * @param {string} folder  manifest klasör anahtarı, ör. 'projects/trabzon'
  * @param {string} altBase alt metninin başı, ör. proje adı
- * @returns {{src:string, srcSet:string, width:number, height:number, alt:string}[]}
+ * @returns {{src:string, srcSet:string, variants:object[], width:number, height:number, alt:string}[]}
  */
 export function getPhotos(folder, altBase) {
   const items = manifest.folders[folder] ?? []
@@ -31,14 +32,9 @@ export function getPhotos(folder, altBase) {
     const variants = item.widths
       .map((w) => ({ w, url: urlFor(folder, item.name, w) }))
       .filter((v) => v.url)
-    // Varsayılan src: 960 px veya mevcut en yakın küçük kopya
-    const fallback = [...variants].reverse().find((v) => v.w <= 960) ?? variants[0]
 
     return {
-      src: fallback?.url,
-      srcSet: variants.map((v) => `${v.url} ${v.w}w`).join(', '),
-      width: item.width,
-      height: item.height,
+      ...toImage(variants, item.width, item.height),
       alt: `${altBase} – fotoğraf ${index + 1}`
     }
   })

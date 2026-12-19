@@ -1,6 +1,10 @@
 import { Link } from 'react-router'
-import kapakImg from '../assets/images/kapak/kapa_5.jpeg'
+import ResponsiveImage from './ResponsiveImage'
+import { coverSizes, getImage } from '../data/images'
 import './Hero.css'
+
+// Kapak fotoğrafı (images/kapak/kapa_5.jpeg): galerideki 1.jpeg ile aynı dosya, hazır WebP kopyaları kullanılır
+const COVER = getImage('gallery/general/1', 1600, 900)
 
 export default function Hero() {
   const handleScrollToAbout = (e) => {
@@ -12,7 +16,16 @@ export default function Hero() {
   }
 
   return (
-    <section className="hero-section" style={{ backgroundImage: `url(${kapakImg})` }}>
+    <section className="hero-section">
+      <ResponsiveImage
+        image={COVER}
+        sizes={coverSizes(COVER)}
+        phone={960}
+        tablet={1600}
+        alt=""
+        className="hero-bg"
+        fetchPriority="high"
+      />
       <div className="hero-overlay"></div>
       <div className="hero-container">
         <div className="hero-content">

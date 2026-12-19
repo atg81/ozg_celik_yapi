@@ -231,11 +231,11 @@
   }
 }
 
-/* Tablet: iki sütun */
+/* Tablet: iki sütun, bağlantılar için en az 44px dokunma alanı */
 @media (max-width: 1024px) {
   .footer-container {
-    padding-left: 28px;
-    padding-right: 28px;
+    padding-left: var(--page-gutter);
+    padding-right: var(--page-gutter);
   }
 
   .footer-grid {
@@ -243,45 +243,60 @@
     gap: 48px 40px;
     padding: 60px 0 52px;
   }
-}
 
-@media (max-width: 768px) {
-  .footer-container {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-}
-
-/* Mobil: tek sütun, bağlantılar için daha geniş dokunma alanı */
-@media (max-width: 640px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
-    padding: 52px 0 44px;
+  .footer-heading {
+    margin-bottom: 14px;
   }
 
   .footer-list {
-    gap: 4px;
-  }
-
-  .footer-services {
-    gap: 12px;
-  }
-
-  .footer-contact-list {
-    gap: 6px;
+    gap: 0;
   }
 
   .footer-link,
   .footer-contact-link {
-    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .footer-contact-link {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .footer-services {
+    gap: 14px;
+    padding-top: 12px;
+  }
+
+  .footer-contact-title {
+    margin-top: 10px;
+    margin-bottom: 8px;
   }
 
   .footer-contact-icon {
-    margin-top: 10px;
+    margin-top: 14px;
   }
 
   .footer-contact-text {
-    padding: 8px 0;
+    padding: 12px 0;
+  }
+
+  .footer-contact-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Mobil: tek sütun */
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    padding: 48px 0 40px;
+  }
+
+  .footer-brand-text {
+    max-width: none;
   }
 }

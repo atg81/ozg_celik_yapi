@@ -192,3 +192,101 @@
   object-fit: cover;
   display: block;
 }
+
+/* ─── RESPONSIVE ─── */
+/* Küçük laptop / yatay tablet: iki sütun korunur, boşluklar daralır */
+@media (max-width: 1024px) {
+  .about-screen {
+    padding: 64px var(--page-gutter);
+  }
+
+  .about-grid {
+    gap: 40px;
+  }
+
+  .about-text-content,
+  .about-visual-content {
+    min-width: 0;
+  }
+
+  .about-feature-img {
+    height: auto;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-feature-img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* Dikey tablet ve telefon: tek sütun; görseller kendi oranında, kırpılmadan */
+@media (max-width: 768px) {
+  .about-screen {
+    min-height: 0;
+  }
+
+  .about-grid.text-left,
+  .about-grid.image-left {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 36px;
+  }
+
+  .about-text-content,
+  .about-visual-content {
+    flex: none;
+    width: 100%;
+    max-width: none;
+  }
+
+  .image-wrapper {
+    max-width: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-screen {
+    padding: 52px var(--page-gutter);
+  }
+
+  .section-meta {
+    font-size: 12.5px;
+  }
+
+  .about-heading {
+    font-size: 32px;
+  }
+
+  .sub-heading {
+    font-size: 23px;
+  }
+
+  .heading-underline {
+    margin-bottom: 24px;
+  }
+
+  .about-paragraph {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+  }
+
+  .about-logo-img {
+    max-width: 320px;
+  }
+
+  .image-wrapper {
+    box-shadow: 0 10px 28px rgba(18, 33, 47, 0.12);
+  }
+
+  .quote-badge {
+    display: block;
+    margin-top: 24px;
+    padding: 14px 18px;
+  }
+
+  .quote-badge-text {
+    font-size: 14px;
+  }
+}

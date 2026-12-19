@@ -96,6 +96,23 @@
   }
 }
 
+/* Dokunmatik ekranda üzerine gelme yoktur: büyütme simgesi sürekli görünür,
+   yakınlaştırma efekti dokunduktan sonra takılı kalmaz */
+@media (hover: none) {
+  .photo-grid-zoom {
+    right: 10px;
+    bottom: 10px;
+    width: 36px;
+    height: 36px;
+    opacity: 0.92;
+    transform: none;
+  }
+
+  .photo-grid-item:hover .photo-grid-image {
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .photo-grid-image,
   .photo-grid-zoom,
