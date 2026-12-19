@@ -2,10 +2,19 @@ import { Link } from 'react-router'
 import './Projects.css'
 import { featuredProject, referenceProjects, galleryData } from '../data/projects'
 
+// Faaliyet gösterilen proje türleri — yalnızca tanıtım amaçlıdır (bağlantı veya filtre değildir)
+const PROJECT_AREAS = [
+  { number: '01', title: 'YÜZME HAVUZLARI' },
+  { number: '02', title: 'ÇELİK EVLER' },
+  { number: '03', title: 'HANGAR BİNALARI' },
+  { number: '04', title: 'FABRİKA BİNALARI' },
+  { number: '05', title: 'SOĞUK HAVA DEPOLARI' },
+]
+
 export default function Projects() {
   return (
     <main className="projects-page">
-      {/* ─── 1. ÜST BAŞLIK BÖLÜMÜ ─── */}
+      {/* ─── 1. ÜST BAŞLIK BÖLÜMÜ + PROJE ALANLARI ─── */}
       <section className="projects-header-section">
         <div className="projects-header-container">
           <h1 className="projects-page-title">PROJELERİMİZ</h1>
@@ -15,6 +24,16 @@ export default function Projects() {
             gerçekleştiriyoruz. Her projemizde mühendislik disiplinini, güvenilirliği
             ve kaliteli üretim anlayışını ön planda tutuyoruz.
           </p>
+
+          <h2 className="projects-areas-heading">PROJE ALANLARIMIZ</h2>
+          <ul className="projects-areas-grid">
+            {PROJECT_AREAS.map((area) => (
+              <li key={area.number} className="projects-area-card">
+                <span className="projects-area-number">{area.number}</span>
+                <h3 className="projects-area-title">{area.title}</h3>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

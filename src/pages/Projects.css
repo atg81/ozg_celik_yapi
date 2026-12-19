@@ -12,7 +12,7 @@
 }
 
 .projects-header-section {
-  background-color: var(--color-white);
+  background-color: var(--color-neutral);
   padding: 80px 0 56px;
   /* İlk ekran: ekran yüksekliğini doldurur, içerik dikeyde ortalanır */
   min-height: var(--first-screen-height);
@@ -24,16 +24,15 @@
   max-width: 1600px;
   margin: 0 auto;
   padding: 0 60px;
-  text-align: center;
   width: 100%;
 }
 
 .projects-page-title {
   font-family: var(--font-sora);
   font-size: 2.75rem;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--color-primary);
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
   margin-bottom: 24px;
   line-height: 1.2;
 }
@@ -44,7 +43,79 @@
   line-height: 1.75;
   color: #4a5568;
   max-width: 960px;
-  margin: 0 auto;
+}
+
+/* Proje alanları — yalnızca tanıtım kartları (bağlantı, buton veya filtre değildir) */
+.projects-areas-heading {
+  font-family: var(--font-sora);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-secondary);
+  margin-top: 48px;
+  margin-bottom: 18px;
+}
+
+.projects-areas-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Beş kart da aynı boyutta ve aynı görünümde; üzerine gelince laciverte döner */
+.projects-area-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 168px;
+  background-color: var(--color-white);
+  border: 1px solid rgba(18, 33, 47, 0.08);
+  border-radius: 4px;
+  padding: 28px 24px;
+  cursor: default;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Numara ve yanında ince yeşil çizgi */
+.projects-area-number {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-sora);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  color: var(--color-secondary);
+  margin-bottom: 24px;
+  transition: color 0.3s ease;
+}
+
+.projects-area-number::after {
+  content: '';
+  width: 40px;
+  height: 2px;
+  background-color: var(--color-accent);
+}
+
+.projects-area-title {
+  font-family: var(--font-sora);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+.projects-area-card:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.projects-area-card:hover .projects-area-number,
+.projects-area-card:hover .projects-area-title {
+  color: var(--color-white);
 }
 
 /* ─── 2. FEATURED PROJECT ─── */
@@ -472,6 +543,11 @@
   .projects-page-title {
     font-size: 2.25rem;
   }
+
+  /* Beş sütun yalnızca masaüstünde; dar ekranda başlıklar taşmasın */
+  .projects-areas-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
@@ -485,6 +561,16 @@
 
   .projects-page-description {
     font-size: 0.95rem;
+  }
+
+  /* Dar ekranda kart başlıkları taşmasın */
+  .projects-areas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-area-card {
+    min-height: 0;
+    padding: 20px 24px;
   }
 
   .projects-featured-section {
