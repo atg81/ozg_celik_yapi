@@ -1,6 +1,5 @@
 import QuoteRequestForm from '../components/QuoteRequestForm'
-import ResponsiveImage from '../components/ResponsiveImage'
-import { coverSizes, getImage } from '../data/images'
+import { getImage } from '../data/images'
 import './Contact.css'
 
 // Fabrikanın gerçek konumu (enlem,boylam). Harita ve bağlantılar bu koordinattan üretilir.
@@ -12,8 +11,13 @@ const FACTORY_MAP = {
   directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${FACTORY_COORDS}`,
 }
 
-// Kapak fotoğrafı: galerideki 5.jpeg'in WebP kopyaları
-const HERO_PHOTO = getImage('gallery/general/5', 1600, 1204)
+// Kapak fotoğrafı: galerideki "EDREMİT KAPALI SPOR SALONU 007" fotoğrafının WebP kopyaları.
+// Üst alanın arka planıdır; ekrana uygun kopyayı Contact.css seçer.
+const HERO_PHOTO_VARS = Object.fromEntries(
+  getImage('gallery/spor-salonu-edremit/edremit-kapali-spor-salonu-007').variants.map(
+    ({ w, url }) => [`--contact-hero-photo-${w}`, `url(${url})`]
+  )
+)
 
 const FORM_SECTION_ID = 'iletisim-formu'
 
@@ -74,19 +78,12 @@ export default function Contact() {
   return (
     <main className="contact-page" aria-label="İletişim ve Teklif Talep Sayfası">
 
-      {/* ─── 1. FOTOĞRAFLI ÜST ALAN ─── */}
-      <section className="contact-hero" aria-labelledby="contact-hero-heading">
-        <ResponsiveImage
-          image={HERO_PHOTO}
-          sizes={coverSizes(HERO_PHOTO)}
-          phone={960}
-          tablet={1600}
-          className="contact-hero-bg"
-          alt=""
-          fetchPriority="high"
-        />
-        <div className="contact-hero-overlay" aria-hidden="true" />
-
+      {/* ─── 1. TAM GENİŞLİK FOTOĞRAFLI ÜST ALAN ─── */}
+      <section
+        className="contact-hero"
+        style={HERO_PHOTO_VARS}
+        aria-labelledby="contact-hero-heading"
+      >
         <div className="contact-hero-container">
           <p className="contact-hero-eyebrow">
             MÜHENDİSLİK HİZMETLERİ &amp; TEKNİK FİZİBİLİTE

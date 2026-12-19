@@ -10,7 +10,8 @@ const urls = import.meta.glob(
   [
     '../assets/images/optimized/{project,ana_sayfa,faaliyet,ilkeler_degerler,logo}/*.webp',
     // Kapaklar: orijinalleri galeride de bulunan fotoğraflar (aynı dosyanın hazır kopyaları)
-    '../assets/images/optimized/gallery/general/{1,5}-*.webp',
+    '../assets/images/optimized/gallery/general/1-*.webp',
+    '../assets/images/optimized/gallery/spor-salonu-edremit/edremit-kapali-spor-salonu-007-*.webp',
     '../assets/images/optimized/projects/dumlupinar-havuz/img-0201-*.webp',
   ],
   { eager: true, query: '?url', import: 'default' }

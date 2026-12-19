@@ -12,45 +12,39 @@
   min-height: calc(100vh - 84px);
 }
 
-/* ─── 2. FOTOĞRAFLI ÜST ALAN ─── */
+/* ─── 2. TAM GENİŞLİK FOTOĞRAFLI ÜST ALAN ─── */
 .contact-hero {
-  background-color: var(--color-primary);
-  position: relative;
-  overflow: hidden;
+  --contact-hero-photo: var(--contact-hero-photo-1600);
+  /* Lacivert (#12212F): metnin arkasında yoğun, sağa doğru açılır */
+  --contact-hero-overlay: linear-gradient(
+    90deg,
+    rgba(18, 33, 47, 0.98) 0%,
+    rgba(18, 33, 47, 0.92) 38%,
+    rgba(18, 33, 47, 0.6) 67%,
+    rgba(18, 33, 47, 0.45) 100%
+  );
+
   /* İlk ekran: ekran yüksekliğini doldurur, içerik dikeyde ortalanır */
   min-height: var(--first-screen-height);
   display: flex;
   align-items: center;
-}
 
-.contact-hero-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-/* Lacivert katman: yazının arkasında koyu, sağa doğru açılır — çelik yapı görünür kalır */
-.contact-hero-overlay {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(90deg,
-      rgba(18, 33, 47, 0.86) 0%,
-      rgba(18, 33, 47, 0.74) 45%,
-      rgba(18, 33, 47, 0.38) 100%),
-    linear-gradient(0deg, rgba(18, 33, 47, 0.45) 0%, rgba(18, 33, 47, 0) 35%);
+  /* Üstten alta: koyuluk · renk tonu (gri yüzeyler de laciverte döner) · fotoğraf */
+  background-color: var(--color-primary);
+  background-image:
+    var(--contact-hero-overlay),
+    linear-gradient(rgba(18, 33, 47, 0.7), rgba(18, 33, 47, 0.7)),
+    var(--contact-hero-photo);
+  background-blend-mode: normal, color, normal;
+  background-position: center;
+  background-size: cover;
 }
 
 .contact-hero-container {
-  position: relative;
-  z-index: 1;
+  width: 100%;
   max-width: 1600px;
   margin: 0 auto;
   padding: 72px 60px 64px;
-  width: 100%;
 }
 
 .contact-hero-eyebrow {
@@ -786,6 +780,16 @@
 
 /* ─── 8. RESPONSIVE ─── */
 @media (max-width: 1279px) {
+  /* Metin alanın daha büyük kısmını kapladığı için lacivert katman güçlenir */
+  .contact-hero {
+    --contact-hero-overlay: linear-gradient(
+      90deg,
+      rgba(18, 33, 47, 0.96) 0%,
+      rgba(18, 33, 47, 0.88) 50%,
+      rgba(18, 33, 47, 0.68) 100%
+    );
+  }
+
   /* Dar kartlarda e-posta adresi bölünmesin diye ikon üste geçer */
   .contact-card {
     flex-direction: column;
@@ -845,6 +849,14 @@
 }
 
 @media (max-width: 640px) {
+  .contact-hero {
+    --contact-hero-overlay: linear-gradient(
+      90deg,
+      rgba(18, 33, 47, 0.95) 0%,
+      rgba(18, 33, 47, 0.86) 100%
+    );
+  }
+
   .contact-hero-title {
     font-size: 1.55rem;
   }
@@ -918,6 +930,12 @@
 
   .contact-map-actions {
     padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-hero {
+    --contact-hero-photo: var(--contact-hero-photo-960);
   }
 }
 
