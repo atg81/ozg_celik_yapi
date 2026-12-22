@@ -2,30 +2,31 @@ import './Kvkk.css'
 
 /**
  * Şirket bilgileri — "Veri Sorumlusu" ve "Başvuru ve İletişim" bölümlerinde kullanılır.
- * Değeri boş olan satır sayfada gösterilmez: bilgi doğrulanınca buraya yazmak yeterlidir.
+ * Bir bilgi değiştiğinde yalnızca buradaki değeri güncellemek yeterlidir.
+ * Değeri boş bırakılan satır sayfada gösterilmez.
  */
 const COMPANY = {
   brand: 'ÖZG ÇELİK YAPI',
-  // TODO: Şirketin tam resmî ticari unvanı doğrulanınca yazılacak
-  tradeName: '',
-  // TODO: Şirketin resmî adresi doğrulanınca yazılacak
-  address: '',
+  tradeName: 'ÖZG ÇELİK YAPI',
+  address: 'Çerkez Taşköprü, Düzce, Türkiye',
+  phone: '+90 (534) 778 83 57',
   email: 'ozgcelikozgurunal@hotmail.com',
-  // TODO: Şirket telefonu doğrulanınca yazılacak (ör. '+90 (5XX) XXX XX XX')
-  phone: '',
 }
 
 const LAST_UPDATED = '25.12.2026'
 
 const mailHref = `mailto:${COMPANY.email}`
-const telHref = `tel:${COMPANY.phone.replace(/[^\d+]/g, '')}`
+// Telefon, yalnızca gerçek bir numara yazıldığında tıklanabilir bağlantı olur
+const phoneDigits = COMPANY.phone.replace(/[^\d+]/g, '')
+const telHref = phoneDigits ? `tel:${phoneDigits}` : undefined
 
 // 1. bölümdeki veri sorumlusu bilgileri (boş olanlar gösterilmez)
 const CONTROLLER_ROWS = [
   { label: 'Ticari Unvan', value: COMPANY.tradeName },
+  { label: 'Marka', value: COMPANY.brand },
   { label: 'Adres', value: COMPANY.address },
-  { label: 'E-posta', value: COMPANY.email, href: mailHref },
   { label: 'Telefon', value: COMPANY.phone, href: telHref },
+  { label: 'E-posta', value: COMPANY.email, href: mailHref },
 ].filter((row) => row.value)
 
 /**
@@ -213,6 +214,16 @@ export default function Kvkk() {
               {COMPANY.address && (
                 <p>
                   <strong>Adres:</strong> {COMPANY.address}
+                </p>
+              )}
+              {COMPANY.phone && (
+                <p>
+                  <strong>Telefon:</strong>{' '}
+                  {telHref ? (
+                    <a href={telHref} className="kvkk-link">{COMPANY.phone}</a>
+                  ) : (
+                    COMPANY.phone
+                  )}
                 </p>
               )}
               <p>
