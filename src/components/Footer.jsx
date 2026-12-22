@@ -8,6 +8,7 @@ const BRAND_TEXT =
   'Yapısal çelik sektöründeki deneyimimizi modern mühendislik çözümleriyle birleştirerek, güvenilir ve nitelikli yapılar ortaya koyuyoruz.'
 
 const ABOUT_ID = 'hakkimizda'
+const KVKK_PATH = '/kvkk'
 
 const CORPORATE_LINKS = [
   { label: 'Ana Sayfa', to: '/' },
@@ -173,6 +174,10 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="footer-container footer-bottom-inner">
           <p className="footer-copyright">© 2026 ÖZG ÇELİK YAPI. Tüm hakları saklıdır.</p>
+          <Link to={KVKK_PATH} className="footer-link footer-link--legal" target="_blank"
+            rel="noopener noreferrer" aria-label="KVKK Aydınlatma Metni (yeni sekmede açılır)">
+            KVKK Aydınlatma Metni
+          </Link>
         </div>
       </div>
     </footer>

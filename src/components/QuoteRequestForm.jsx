@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router'
 import './QuoteRequestForm.css'
 
 const INITIAL_FORM = {
@@ -9,7 +10,6 @@ const INITIAL_FORM = {
   projectType: '',
   tonnage: '',
   notes: '',
-  kvkk: false,
 }
 
 /**
@@ -20,6 +20,8 @@ const INITIAL_FORM = {
  *                           Örn: "contact" | "modal"
  *  - variant    : string  — "page" (geniş, iki sütun) | "modal" (tek sütun, kompakt)
  *  - onSuccess  : fn?     — Başarılı gönderimde çağrılacak isteğe bağlı callback
+ *
+ * KVKK bağlantısı yeni sekmede açılır: form ve içindeki bilgiler bu sekmede olduğu gibi kalır.
  */
 export default function QuoteRequestForm({ idPrefix = 'qrf', variant = 'page', onSuccess }) {
   const [form, setForm] = useState(INITIAL_FORM)
@@ -51,7 +53,6 @@ export default function QuoteRequestForm({ idPrefix = 'qrf', variant = 'page', o
     if (!form.phone.trim()) errs.phone = 'Bu alan zorunludur.'
     if (!form.projectType) errs.projectType = 'Proje türü seçiniz.'
     if (!form.notes.trim()) errs.notes = 'Bu alan zorunludur.'
-    if (!form.kvkk) errs.kvkk = 'Devam etmek için onaylayınız.'
     return errs
   }
 
@@ -290,29 +291,21 @@ export default function QuoteRequestForm({ idPrefix = 'qrf', variant = 'page', o
 
       </div>
 
-      {/* KVKK */}
+      {/* KVKK — yalnızca bilgilendirme (onay kutusu değildir) */}
       <div className="qrf-kvkk-row">
-        <label className={`qrf-kvkk-label${errors.kvkk ? ' qrf-kvkk-label--error' : ''}`}>
-          <input
-            id={id('kvkk')}
-            name="kvkk"
-            type="checkbox"
-            className="qrf-checkbox"
-            checked={form.kvkk}
-            onChange={handleChange}
-            aria-required="true"
-            aria-describedby={errors.kvkk ? id('kvkk-err') : undefined}
-          />
-          <span className="qrf-kvkk-text">
-            KVKK Aydınlatma Metni kapsamında, talebimin değerlendirilmesi için
-            verdiğim bilgilerin işlenmesini kabul ediyorum.
-          </span>
-        </label>
-        {errors.kvkk && (
-          <span id={id('kvkk-err')} className="qrf-error qrf-error--kvkk" role="alert">
-            {errors.kvkk}
-          </span>
-        )}
+        <p className="qrf-kvkk-text">
+          Kişisel verilerinizin işlenmesine ilişkin ayrıntılı bilgi için{' '}
+          <Link
+            to="/kvkk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="qrf-kvkk-link"
+            aria-label="KVKK Aydınlatma Metni (yeni sekmede açılır)"
+          >
+            KVKK Aydınlatma Metni
+          </Link>
+          'ni inceleyebilirsiniz.
+        </p>
       </div>
 
       {/* SUBMIT */}

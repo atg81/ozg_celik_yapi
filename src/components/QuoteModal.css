@@ -223,26 +223,9 @@
   margin-bottom: 18px;
 }
 
-.quote-modal-body .qrf-kvkk-label {
-  gap: 12px;
-}
-
-.quote-modal-body .qrf-checkbox {
-  width: 18px;
-  height: 18px;
-}
-
 .quote-modal-body .qrf-kvkk-text {
   font-size: 0.835rem;
   color: rgba(18, 33, 47, 0.78);
-}
-
-.quote-modal-body .qrf-kvkk-label--error .qrf-kvkk-text {
-  color: #c0392b;
-}
-
-.quote-modal-body .qrf-error--kvkk {
-  margin-left: 30px;
 }
 
 .quote-modal-body .qrf-submit-btn {

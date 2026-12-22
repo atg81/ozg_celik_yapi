@@ -9,6 +9,7 @@ import Projects from './pages/Projects'
 import Activities from './pages/Activities'
 import References from './pages/References'
 import Contact from './pages/Contact'
+import Kvkk from './pages/Kvkk'
 
 // Fotoğraf ağırlıklı sayfalar ayrı paket olarak, yalnızca açıldıklarında yüklenir
 const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
@@ -51,6 +52,7 @@ function App() {
           <Route path="/faaliyet-alanlari" element={<Activities />} />
           <Route path="/referanslarimiz" element={<References />} />
           <Route path="/iletisim" element={<Contact />} />
+          <Route path="/kvkk" element={<Kvkk />} />
           {/* Bilinmeyen adresler ana sayfaya yönlendirilir */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
