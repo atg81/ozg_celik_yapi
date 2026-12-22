@@ -424,6 +424,7 @@
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--color-secondary);
+  text-decoration: none;
   letter-spacing: 0.04em;
   display: inline-flex;
   align-items: center;
@@ -431,9 +432,8 @@
   background: none;
   border: none;
   padding: 0;
-  cursor: default;
+  cursor: pointer;
   opacity: 0.55;
-  pointer-events: none;
   user-select: none;
 }
 

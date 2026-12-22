@@ -1,7 +1,12 @@
+import { Link } from 'react-router'
 import './References.css'
 import ResponsiveImage from '../components/ResponsiveImage'
 import { getImage } from '../data/images'
 import { referenceMatrix, featuredReferences } from '../data/references'
+import { allProjects } from '../data/projects'
+
+// Öne çıkan referansların detay sayfaları: aynı id'li proje kaydının adresi (src/data/projects.js)
+const DETAIL_PATHS = Object.fromEntries(allProjects.map((p) => [p.id, p.detailPath]))
 
 // Kapak zemini (images/referans/referans.jpeg): Dumlupınar projesindeki IMG_0201 ile aynı dosya,
 // hazır WebP kopyaları kullanılır. Ekrana uygun olanı References.css seçer.
@@ -120,10 +125,9 @@ export default function References() {
 
                   <div className="references-card-spacer" />
 
-                  {/* Görsel öğe — şimdilik işlevsiz */}
-                  <span className="references-card-btn" aria-hidden="true">
+                  <Link to={DETAIL_PATHS[project.id]} className="references-card-btn">
                     DETAYLARI İNCELE →
-                  </span>
+                  </Link>
                 </div>
               </article>
             ))}
