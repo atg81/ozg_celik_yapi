@@ -248,7 +248,7 @@ export default function Activities() {
                 <ResponsiveImage
                   image={SERVICE_FEATURED.image}
                   sizes="min(57vw, 840px)"
-                  alt="ÖZG ÇELİK YAPI İmalat Tesisi"
+                  alt="ÖZG ÇELİK YAPI imalat tesisinde çelik elemanların kaynak işlemi"
                   className="activities-featured-image"
                   loading="lazy"
                 />

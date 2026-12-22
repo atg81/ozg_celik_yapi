@@ -29,7 +29,7 @@ export default function Gallery() {
         .filter((project) => project.photos.length > 0),
     []
   )
-  const generalPhotos = useMemo(() => getPhotos(generalGallery.photoFolder, 'Genel galeri'), [])
+  const generalPhotos = useMemo(() => getPhotos(generalGallery.photoFolder, 'ÖZG ÇELİK YAPI çelik konstrüksiyon uygulaması'), [])
   const cover = getPhoto('project', 'galeri.jpeg')
   const [photosReady, coverProps] = useCoverFirst(cover?.src)
 

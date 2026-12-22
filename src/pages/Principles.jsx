@@ -12,7 +12,7 @@ const PRINCIPLES_DATA = [
     description:
       'Projelerimizin her aşamasında verdiğimiz sözlerin arkasında duruyor, iş ortaklarımızla uzun vadeli ve güvene dayalı ilişkiler kuruyoruz. Planlama, üretim ve uygulama süreçlerinde disiplinli çalışma anlayışımızla güvenilir çözümler sunuyoruz.',
     image: getImage('ilkeler_degerler/guvenilirlik'),
-    alt: 'ÖZG ÇELİK YAPI - Güvenilirlik'
+    alt: 'Vinçle yerine yerleştirilen kemerli çelik çatı makası'
   },
   {
     number: '02',
@@ -20,7 +20,7 @@ const PRINCIPLES_DATA = [
     description:
       'Başarının yalnızca ortaya çıkan yapıyla değil, o yapıyı hayata geçiren insanlarla mümkün olduğuna inanıyoruz. Çalışanlarımızın, iş ortaklarımızın ve müşterilerimizin değerini gözeten bir çalışma kültürünü benimsiyoruz.',
     image: getImage('ilkeler_degerler/insana-saygi'),
-    alt: 'ÖZG ÇELİK YAPI - İnsana Saygı'
+    alt: 'Montajı süren çelik yapı kolonları'
   },
   {
     number: '03',
@@ -28,7 +28,7 @@ const PRINCIPLES_DATA = [
     description:
       'Yıllar içinde oluşturduğumuz kurumsal saygınlığı her projemizde korumayı temel sorumluluklarımızdan biri olarak görüyoruz. İşimize gösterdiğimiz özen, profesyonel yaklaşımımız ve müşterilerimizle kurduğumuz ilişkiler bu anlayışın temelini oluşturuyor.',
     image: getImage('ilkeler_degerler/sayginlik'),
-    alt: 'ÖZG ÇELİK YAPI - Saygınlık'
+    alt: 'Tırla taşınan çelik kafes kiriş'
   },
   {
     number: '04',
@@ -36,7 +36,7 @@ const PRINCIPLES_DATA = [
     description:
       'Gerçekleştirdiğimiz her işte yüksek kalite standartlarını hedefliyor, üretimden montaja kadar tüm süreçlerde teknik gerekliliklere ve işçilik kalitesine önem veriyoruz. Amacımız yalnızca bir yapı üretmek değil, uzun yıllar güvenle hizmet edecek çözümler ortaya koymaktır.',
     image: getImage('ilkeler_degerler/kalite'),
-    alt: 'ÖZG ÇELİK YAPI - Üstün Kalite'
+    alt: 'İmalatı ve boyası tamamlanmış çelik konstrüksiyon elemanları'
   }
 ]
 
@@ -62,7 +62,7 @@ export default function Principles() {
             <ResponsiveImage
               image={heroImage}
               sizes="min(calc(100vw - 120px), 1480px)"
-              alt="ÖZG ÇELİK YAPI Çelik Yapı Mühendisliği"
+              alt="Mobil vinçlerle çelik kiriş montajı"
               className="principles-hero-image"
               fetchPriority="high"
             />

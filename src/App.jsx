@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect, lazy, Suspense } from 'react'
-import { Routes, Route, Navigate, useLocation } from 'react-router'
+import { Routes, Route, useLocation } from 'react-router'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import QuoteModal from './components/QuoteModal'
@@ -10,6 +10,8 @@ import Activities from './pages/Activities'
 import References from './pages/References'
 import Contact from './pages/Contact'
 import Kvkk from './pages/Kvkk'
+import NotFound from './pages/NotFound'
+import SeoManager from './seo/SeoManager'
 
 // Fotoğraf ağırlıklı sayfalar ayrı paket olarak, yalnızca açıldıklarında yüklenir
 const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
@@ -38,11 +40,13 @@ function App() {
 
   return (
     <div className="app-container">
+      <SeoManager />
       <Navbar
         onTeklifClick={openModal}
         teklifBtnRef={teklifBtnRef}
       />
       <Suspense fallback={pageFallback}>
+        {/* Yeni bir sayfa eklenirse başlık ve açıklaması src/seo/seo.js'e de yazılmalıdır */}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/ilkelerimiz-ve-degerlerimiz" element={<Principles />} />
@@ -53,8 +57,8 @@ function App() {
           <Route path="/referanslarimiz" element={<References />} />
           <Route path="/iletisim" element={<Contact />} />
           <Route path="/kvkk" element={<Kvkk />} />
-          {/* Bilinmeyen adresler ana sayfaya yönlendirilir */}
-          <Route path="*" element={<Navigate to="/" replace />} />
+          {/* Bilinmeyen adresler: sayfa bulunamadı (build'de 404.html) */}
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
       <Footer />

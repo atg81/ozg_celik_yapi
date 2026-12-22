@@ -1,0 +1,132 @@
+/* =============================================
+   NOT FOUND PAGE — NotFound.css
+   ÖZG ÇELİK YAPI — Sayfa bulunamadı (404)
+   Tüm seçiciler nf-* önekiyle başlar. Başlık bandı KVKK sayfasıyla,
+   butonlar ana sayfa kapağındaki butonlarla aynı görünümdedir.
+   ============================================= */
+
+.nf-page {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-neutral);
+}
+
+.nf-hero {
+  min-height: var(--first-screen-height);
+  display: flex;
+  align-items: center;
+  background-color: var(--color-primary);
+  padding: 80px 0 72px;
+}
+
+.nf-container {
+  width: 100%;
+  max-width: calc(880px + 2 * var(--page-gutter));
+  margin: 0 auto;
+  padding: 0 var(--page-gutter);
+}
+
+.nf-code {
+  font-family: var(--font-sora);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--color-accent);
+}
+
+.nf-title {
+  margin-top: 16px;
+  font-family: var(--font-sora);
+  font-size: clamp(1.55rem, 3.2vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: var(--color-white);
+  text-wrap: balance;
+}
+
+/* Yeşil vurgu çizgisi */
+.nf-title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-top: 28px;
+  background-color: var(--color-accent);
+}
+
+.nf-desc {
+  max-width: 640px;
+  margin-top: 24px;
+  font-family: var(--font-inter);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.nf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.nf-btn {
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background-color: rgba(18, 33, 47, 0.5);
+  color: var(--color-white);
+  border: 1px solid var(--color-secondary);
+  padding: 16px 34px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.nf-btn:hover {
+  background-color: rgba(49, 90, 115, 0.35);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.nf-btn--primary {
+  font-weight: 700;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 14px rgba(139, 174, 50, 0.25);
+}
+
+.nf-btn--primary:hover {
+  background-color: #99be38;
+  border-color: #99be38;
+  box-shadow: 0 6px 20px rgba(139, 174, 50, 0.35);
+}
+
+@media (max-width: 640px) {
+  .nf-hero {
+    padding: 56px 0;
+  }
+
+  .nf-actions {
+    flex-direction: column;
+  }
+
+  .nf-btn {
+    padding: 16px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-btn,
+  .nf-btn:hover {
+    transition: none;
+    transform: none;
+  }
+}

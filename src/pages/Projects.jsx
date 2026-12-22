@@ -29,7 +29,7 @@ export default function Projects() {
           <h1 className="projects-page-title">PROJELERİMİZ</h1>
           <p className="projects-page-description">
             Yapısal çelik sektöründeki deneyimimiz ve uzman kadromuzla, endüstriyel
-            tesislerden spor yapılarına kadar farklı ölçeklerde projeler
+            tesislerden spor yapılarına kadar farklı ölçeklerde çelik konstrüksiyon projeleri
             gerçekleştiriyoruz. Her projemizde mühendislik disiplinini, güvenilirliği
             ve kaliteli üretim anlayışını ön planda tutuyoruz.
           </p>
@@ -152,7 +152,7 @@ export default function Projects() {
                 <ResponsiveImage
                   image={galleryData.image}
                   sizes={GALLERY_CARD_SIZES}
-                  alt={galleryData.title}
+                  alt="ÖZG ÇELİK YAPI proje fotoğrafları galerisi"
                   className="projects-gallery-image"
                   loading="lazy"
                 />

@@ -1,11 +1,13 @@
 import { useMemo } from 'react'
-import { Link, Navigate, useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import PhotoGrid from '../components/PhotoGrid'
 import ResponsiveImage from '../components/ResponsiveImage'
+import NotFound from './NotFound'
 import { allProjects } from '../data/projects'
 import { getPhoto, getPhotos } from '../data/photos'
 import { LOGO, coverSizes } from '../data/images'
 import { useCoverFirst } from '../hooks/useCoverFirst'
+import { projectNameWithPlace } from '../seo/seo'
 import './ProjectDetail.css'
 
 const pad = (n) => String(n).padStart(2, '0')
@@ -21,14 +23,15 @@ export default function ProjectDetail() {
   const project = allProjects[index]
 
   const photos = useMemo(
-    () => (project ? getPhotos(project.photoFolder, project.name) : []),
+    // Fotoğraf alt metni: proje adı ve doğrulanmış konum, ör. "…, Yeşilköy / İstanbul – fotoğraf 3"
+    () => (project ? getPhotos(project.photoFolder, projectNameWithPlace(project)) : []),
     [project]
   )
   const cover = project && (getPhoto('project', project.cover) ?? photos[0])
   const [photosReady, coverProps] = useCoverFirst(cover?.src)
 
-  // Bilinmeyen proje adresi → Projelerimiz sayfası
-  if (!project) return <Navigate to="/projelerimiz" replace />
+  // Bilinmeyen proje adresi → sayfa bulunamadı
+  if (!project) return <NotFound />
 
   const total = allProjects.length
   const prev = allProjects[(index - 1 + total) % total]

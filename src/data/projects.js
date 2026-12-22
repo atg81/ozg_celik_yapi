@@ -102,11 +102,11 @@ export const referenceProjects = [
   {
     id: 'karsu-masukiye-soguk-hava',
     name: 'Soğuk Hava Deposu',
-    location: 'Maşukiye / İzmit',
+    location: 'Maşukiye',
     year: 1900,
     tonnage: 130,
     image: getImage('project/masukiye'),
-    verifiedLocation: null,
+    verifiedLocation: 'Maşukiye',
     slug: 'soguk-hava-deposu',
     photoFolder: 'projects/soguk-hava-deposu',
     cover: 'masukiye.jpeg',

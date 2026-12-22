@@ -56,5 +56,8 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react(), quoteApi(env)],
+    // Prerender (scripts/prerender.mjs), ayrı yüklenen sayfaların CSS dosyalarını bu listeden bulur;
+    // liste build sonunda silinir, yayına gitmez
+    build: { manifest: true },
   }
 })

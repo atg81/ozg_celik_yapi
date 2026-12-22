@@ -54,7 +54,7 @@ export default function AboutSection() {
                 <ResponsiveImage
                   image={ortaImg}
                   sizes="750px"
-                  alt="ÖZG ÇELİK YAPI Üretim ve Proje Saha Çalışması"
+                  alt="Montajı süren çelik çatı kafes sistemi"
                   className="about-feature-img"
                   loading="lazy"
                 />
@@ -115,7 +115,7 @@ export default function AboutSection() {
                 <ResponsiveImage
                   image={sonImg}
                   sizes="560px"
-                  alt="ÖZG ÇELİK YAPI İnsana Değer Veren Yapı Anlayışı"
+                  alt="Sahada yükselen çelik yapı kolonları"
                   className="about-feature-img"
                   loading="lazy"
                 />

@@ -9,8 +9,11 @@ import { useEffect, useState } from 'react'
  *
  * Ziyaretçi kapak inmeden sayfayı kaydırırsa beklenmez: artık görünen alan ızgaradır.
  *
+ * Hazır HTML'de (prerender) kapak, React sayfayı canlandırmadan önce inmiş olabilir; o zaman
+ * onLoad hiç gelmez. ref bu durumu yakalar: görsel zaten inmişse ızgara hemen açılır.
+ *
  * @param {string} [coverSrc] kapağın adresi; kapak yoksa beklenmez
- * @returns {[boolean, {onLoad: Function, onError: Function}]} [ızgara yüklenebilir mi, kapak <img> özellikleri]
+ * @returns {[boolean, {ref: Function, onLoad: Function, onError: Function}]} [ızgara yüklenebilir mi, kapak <img> özellikleri]
  */
 export function useCoverFirst(coverSrc) {
   // Adres tutulur: başka projeye geçilince yeni kapak için kendiliğinden yeniden beklenir
@@ -29,5 +32,8 @@ export function useCoverFirst(coverSrc) {
   }, [ready, coverSrc])
 
   const release = () => setReleasedSrc(coverSrc)
-  return [ready, { onLoad: release, onError: release }]
+  const ref = (img) => {
+    if (img?.complete) release()
+  }
+  return [ready, { ref, onLoad: release, onError: release }]
 }
